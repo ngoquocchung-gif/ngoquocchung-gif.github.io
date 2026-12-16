@@ -12,7 +12,7 @@ main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
 h1{font-size:24px;line-height:1.3;margin:6px 0 4px}h2{font-size:18.5px;margin:26px 0 8px}
 .meta{color:var(--muted);font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
-table{width:100%;border-collapse:collapse;font-size:14.5px}th,td{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14.5px}th,td{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th:first-child{width:28%}th{color:var(--muted);font-weight:600}
 a{color:var(--pri)}ul{padding-left:20px}li{margin:4px 0}
 .en{margin-top:36px;border-top:2px solid var(--line);padding-top:10px}
 </style>
@@ -20,31 +20,28 @@ a{color:var(--pri)}ul{padding-left:20px}li{margin:4px 0}
 <body>
 <main>
 <h1>Chính sách quyền riêng tư</h1>
-<div class="meta">Ứng dụng <b>English AI Tutor</b>
-(mã ứng dụng vn.englishcoach.aitutor) · Nhà phát triển:
-<b>TradeScope Apps</b> · Liên hệ:
-<a href="mailto:tradescope.support@gmail.com">
-tradescope.support@gmail.com</a>· Cập nhật: 06/12/2026</div>
+<div class="meta">Ứng dụng <b>English AI Tutor</b> (mã ứng dụng vn.englishcoach.aitutor) · Nhà phát triển: <b>TradeScope Apps</b> · Liên hệ: <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a> · Cập nhật: 16/12/2026</div>
 
-<div class="card"><b>Tóm tắt:</b> Ứng dụng không có tài khoản và không có máy chủ riêng. Tiến độ học và API key của bạn nằm trên điện thoại. Khi bạn dùng tính năng AI, nội dung liên quan được gửi thẳng tới Google Gemini bằng API key <i>của chính bạn</i>. Ứng dụng hiển thị quảng cáo Google AdMob và bán gói PRO (thuê bao) qua Google Play.</div>
+<div class="card"><b>Tóm tắt:</b> Ứng dụng không có tài khoản. Máy chủ của nhà phát triển không lưu tiến độ học hay API key của bạn. Thư viện cộng đồng luôn nhận nội dung học do AI tạo, kèm một mã cài đặt đã mã hóa, lưu riêng theo ngôn ngữ giải thích. Tiến độ học và API key của bạn được lưu trên điện thoại, và trong bản sao lưu Google của chính bạn nếu bạn bật sao lưu. Khi bạn dùng tính năng AI, nội dung liên quan (kể cả tên gọi và trình độ để cá nhân hóa) được gửi thẳng tới Google Gemini bằng API key <i>của chính bạn</i>. Ứng dụng hiển thị quảng cáo Google AdMob.</div>
 
 <h2>1. Dữ liệu lưu trên thiết bị của bạn</h2>
 <ul>
-<li>Tên gọi bạn nhập, trình độ, mục tiêu học, tiến độ 6000 từ, lịch ôn, lỗi hay gặp, bài học đã tạo và kho bài.</li>
+<li>Tên gọi bạn nhập, trình độ, mục tiêu học, tiến độ 6000 từ, điểm số, lịch ôn, lỗi hay gặp, lịch sử học và trò chuyện với giáo viên AI, bài học đã tạo và kho bài.</li>
 <li>Gemini API key và (nếu bạn nhập) Cloudflare API token / Account ID.</li>
-<li>Dữ liệu này nằm trong bộ nhớ riêng của ứng dụng, nhà phát triển không thu thập và không xem được. Bạn có thể xuất bản sao lưu, xóa kho bài trong tab Cá nhân, hoặc gỡ ứng dụng để xóa toàn bộ.</li>
+<li>Dữ liệu này nằm trong bộ nhớ riêng của ứng dụng, nhà phát triển không thu thập và không xem được. Bạn có thể xuất bản sao lưu hoặc xóa kho bài và API key trong tab Cá nhân.</li>
+<li>Nếu bạn bật sao lưu của Google trên điện thoại, Android Backup lưu vào tài khoản Google của bạn API key, số lượt miễn phí đã dùng và một bản sao gần như toàn bộ dữ liệu học (tên gọi, hồ sơ, tiến độ, lịch sử trò chuyện, bài học; không gồm audio) để khôi phục khi bạn cài lại ứng dụng hoặc đổi máy. API key và số lượt miễn phí còn được giữ trong Google Block Store cho cùng mục đích. Nhà phát triển không nhận và không xem được các bản này.</li>
 </ul>
 
 <h2>2. Dữ liệu gửi tới bên thứ ba khi bạn dùng tính năng</h2>
 <table>
 <tr><th>Dịch vụ</th><th>Dữ liệu gửi đi</th><th>Mục đích</th></tr>
-<tr><td>Google Gemini API<br><a href="https://ai.google.dev/gemini-api/terms">Điều khoản</a> · <a href="https://policies.google.com/privacy">Quyền riêng tư</a></td><td>Câu trả lời, câu hỏi bạn nhập; bản ghi giọng nói khi bạn luyện nói, hội thoại Live, phiên dịch; nội dung cần tạo bài, chấm bài, đọc thành tiếng. Gửi kèm API key của bạn.</td><td>Tạo bài học, chấm điểm, hội thoại, phát âm. Với gói miễn phí của Google, Google có thể dùng nội dung để cải thiện dịch vụ theo điều khoản của Google.</td></tr>
+<tr><td>Google Gemini API<br><a href="https://ai.google.dev/gemini-api/terms">Điều khoản</a> · <a href="https://policies.google.com/privacy">Quyền riêng tư</a></td><td>Câu trả lời, câu hỏi bạn nhập; bản ghi giọng nói khi bạn luyện nói, hội thoại Live, phiên dịch; nội dung cần tạo bài, chấm bài, đọc thành tiếng. Để cá nhân hóa, giáo viên AI còn nhận tên gọi, trình độ, mục tiêu, lỗi hay gặp và ghi nhớ về các buổi học trước. Gửi kèm API key của bạn.</td><td>Tạo bài học, chấm điểm, hội thoại, phát âm. Với gói miễn phí của Google, Google có thể dùng nội dung để cải thiện dịch vụ theo điều khoản của Google.</td></tr>
 <tr><td>Cloudflare Workers AI (tùy chọn)<br><a href="https://www.cloudflare.com/privacypolicy/">Quyền riêng tư</a></td><td>Mô tả bằng chữ của ảnh minh họa, kèm token của bạn.</td><td>Tạo ảnh minh họa cho bài học, chỉ khi bạn nhập token.</td></tr>
-<tr><td>Google AdMob<br><a href="https://policies.google.com/technologies/ads">Cách Google dùng dữ liệu quảng cáo</a></td><td>Mã nhận dạng quảng cáo (Advertising ID), thông tin thiết bị, địa chỉ IP, tương tác với quảng cáo.</td><td>Hiển thị và đo lường quảng cáo, chống gian lận. Ở khu vực yêu cầu, ứng dụng hỏi sự đồng ý của bạn (Google UMP); bạn đổi lựa chọn trong Cài đặt → Quyền riêng tư quảng cáo, hoặc tắt quảng cáo cá nhân hóa trong cài đặt Google của điện thoại.</td></tr>
-<tr><td>Google Play Billing &amp; RevenueCat (khi mua gói PRO)<br><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Quyền riêng tư Google Payments</a> · <a href="https://www.revenuecat.com/privacy">Quyền riêng tư RevenueCat</a></td><td>Mã giao dịch Google Play, gói đã mua, thời hạn, trạng thái gia hạn và một mã người dùng ẩn danh do RevenueCat tạo. Không gửi tên, email, API key hay dữ liệu học tập. Thông tin thẻ thanh toán do Google Play xử lý, ứng dụng và nhà phát triển không nhận được.</td><td>Xác nhận, gia hạn, khôi phục gói PRO và thống kê doanh thu. Bạn hủy gói trong Google Play → Thanh toán và gói thuê bao.</td></tr>
-<tr><td>Báo cáo nội dung AI (khi bạn bấm 🚩)</td><td>Lý do, ghi chú của bạn, tên màn hình và đoạn nội dung AI bị báo cáo (đã che API key), phiên bản ứng dụng. Không gửi tên, key hay dữ liệu học tập khác.</td><td>Giúp nhà phát triển cải thiện bộ lọc nội dung. Lưu tối đa 12 tháng.</td></tr>
+<tr><td>Google AdMob<br><a href="https://policies.google.com/technologies/ads">Cách Google dùng dữ liệu quảng cáo</a></td><td>Mã nhận dạng quảng cáo (Advertising ID), thông tin thiết bị, địa chỉ IP và vị trí gần đúng suy ra từ IP, tương tác với ứng dụng và quảng cáo, dữ liệu chẩn đoán và hiệu suất.</td><td>Hiển thị và đo lường quảng cáo, chống gian lận. Ở khu vực yêu cầu, ứng dụng hỏi sự đồng ý của bạn (Google UMP); bạn đổi lựa chọn trong Cá nhân → Quyền riêng tư quảng cáo, hoặc tắt quảng cáo cá nhân hóa trong cài đặt Google của điện thoại.</td></tr>
+<tr><td>Thư viện bài học cộng đồng của nhà phát triển (Cloudflare R2 + D1) – nếu phiên bản của bạn bật</td><td>Nội dung giáo dục do AI tạo luôn được gửi lên thư viện (bài học, bài luyện nghe/nói/viết, câu hỏi, đáp án, giải thích, từ vựng, ảnh minh họa, audio), kèm ngôn ngữ giải thích và một mã cài đặt ngẫu nhiên đã mã hóa một chiều. Máy chủ còn nhận từ khóa bạn tìm trong thư viện; ghi mã đó cùng mã bài khi bạn mở một bài; ghi lý do và mã bài khi bạn báo cáo; mã hóa một chiều địa chỉ IP để chống spam. Không gửi lịch sử trò chuyện, cuộc gọi Live, ghi âm/giọng nói, bài viết của bạn, điểm số, tiến độ, hồ sơ, API key hay thông tin đăng nhập. Email trong bài được thay bằng email mẫu, bài có khóa API hoặc tên của bạn không được gửi, ảnh được xóa EXIF. Bộ lọc không bảo đảm phát hiện mọi thông tin cá nhân, vì vậy đừng đưa thông tin riêng vào yêu cầu tạo bài.</td><td>Lưu một bản dùng chung theo ngôn ngữ giải thích để người học cùng ngôn ngữ dùng lại; đếm lượt tải, chống trùng, chống spam, kiểm duyệt. Nội dung đã chia sẻ, lịch sử mở bài và báo cáo chưa tự xóa. Muốn gỡ một bài, hãy bấm 🚩 hoặc email nhà phát triển.</td></tr><tr><td>Google Play Billing &amp; RevenueCat (khi mua gói PRO)<br><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments</a> · <a href="https://www.revenuecat.com/privacy">Quyền riêng tư RevenueCat</a></td><td>Mã giao dịch Google Play, gói đã mua, thời hạn, một mã người dùng ẩn danh do RevenueCat tạo. Không gửi tên, email hay dữ liệu học tập.</td><td>Xác nhận, gia hạn và khôi phục gói PRO. Thanh toán do Google Play xử lý. Cũng dùng để thống kê doanh thu.</td></tr><tr><td>Máy chủ đếm lượt miễn phí của nhà phát triển (Cloudflare) – nếu phiên bản của bạn bật</td><td>Mã máy đã mã hóa một chiều (SHA-256 của Android ID, không gửi mã gốc), tính năng dùng (giáo viên/Hội thoại Live/Phiên dịch Live), mã cuộc gọi Live và thời điểm. Không gửi tên, email, API key hay nội dung hội thoại.</td><td>Đếm lượt miễn phí và chống gian lận. Mã cuộc gọi được dọn sau khoảng 30 ngày; bộ đếm theo mã máy được đặt lại theo chu kỳ nhưng chưa tự xóa.</td></tr><tr><td>YouTube (video hướng dẫn lấy API key)<br><a href="https://policies.google.com/privacy">Quyền riêng tư</a></td><td>Địa chỉ IP, thông tin thiết bị và dữ liệu xem, chỉ khi bạn mở video.</td><td>Phát video hướng dẫn trong ứng dụng.</td></tr>
+<tr><td>Báo cáo nội dung AI (khi bạn bấm 🚩)</td><td>Lý do, ghi chú của bạn, tên màn hình, đoạn chữ đang hiện trên màn hình lúc báo cáo (bạn xem trước được), phiên bản ứng dụng và thời điểm. Chỉ API key và token được che, nên đoạn chữ có thể chứa tên, câu trả lời hoặc nội dung học của bạn. Báo cáo được gửi cho nhà phát triển qua Google Forms hoặc email.</td><td>Giúp nhà phát triển cải thiện bộ lọc nội dung. Chưa có cơ chế tự xóa: báo cáo được giữ tới khi nhà phát triển xóa hoặc bạn yêu cầu xóa.</td></tr>
 </table>
-<p>Mọi kết nối dùng HTTPS. Nhà phát triển không bán dữ liệu của bạn.</p>
+<p>Mọi kết nối dùng HTTPS. Nhà phát triển không bán dữ liệu của bạn. Google, Cloudflare và RevenueCat có thể xử lý dữ liệu trên máy chủ đặt ngoài quốc gia bạn đang ở, kể cả ngoài Việt Nam.</p>
 
 <h2>3. Quyền ứng dụng yêu cầu</h2>
 <ul>
@@ -53,18 +50,67 @@ tradescope.support@gmail.com</a>· Cập nhật: 06/12/2026</div>
 <li><b>Internet</b>: gọi các dịch vụ ở mục 2.</li>
 </ul>
 
-<h2>4. Độ tuổi</h2>
+<h2>4. Lưu giữ và xóa dữ liệu</h2>
+<ul><li>Dữ liệu trên máy được giữ tới khi bạn xóa hoặc gỡ ứng dụng. Xóa kho bài và API key trong ứng dụng không xóa tiến độ, hồ sơ hay lịch sử học với giáo viên AI.</li><li>Muốn xóa toàn bộ: xóa API key và kho bài trong ứng dụng, gỡ ứng dụng, rồi tắt hoặc xóa bản sao lưu trong phần sao lưu Google của điện thoại. Nếu không, dữ liệu có thể được khôi phục khi cài lại.</li><li>Dữ liệu trên máy chủ của nhà phát triển và báo cáo đã gửi chưa có cơ chế tự xóa (trừ địa chỉ IP đã mã hóa, khoảng 2 ngày, và mã cuộc gọi, khoảng 30 ngày); được giữ tới khi nhà phát triển xóa hoặc bạn yêu cầu xóa.</li><li>Gửi yêu cầu xóa tới địa chỉ liên hệ. Bản ghi trên máy chủ chỉ gắn với mã đã mã hóa, nên có thể chúng tôi cần hỏi thêm và không phải lúc nào cũng xác định được bản ghi của bạn.</li><li>Google, RevenueCat, Cloudflare và YouTube giữ dữ liệu họ xử lý theo chính sách của họ.</li></ul>
+
+<h2>5. Bảo mật</h2>
+<p>Dữ liệu trên máy nằm trong vùng lưu riêng mà Android dành cho ứng dụng, dữ liệu truyền đi dùng HTTPS. Máy chủ của nhà phát triển chỉ lưu mã máy, mã cài đặt và địa chỉ IP ở dạng mã hóa một chiều; phần quản trị thư viện được bảo vệ bằng mã bí mật. API key trên máy không được mã hóa thêm, vì vậy hãy khóa màn hình điện thoại và đổi key nếu mất máy. Không biện pháp nào an toàn tuyệt đối.</p>
+
+<h2>6. Độ tuổi</h2>
 <p>Ứng dụng dành cho người từ 18 tuổi trở lên (Google chỉ cấp Gemini API key cho người từ 18 tuổi) và không hướng tới trẻ em.</p>
 
-<h2>5. Quyền của bạn</h2>
-<p>Bạn kiểm soát toàn bộ dữ liệu trên máy (xuất, khôi phục, xóa, gỡ ứng dụng). Muốn xóa báo cáo đã gửi hoặc có câu hỏi, hãy email <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a>. Dữ liệu do Google/Cloudflare xử lý tuân theo chính sách của họ; bạn có thể xóa hoặc tạo lại API key bất kỳ lúc nào tại aistudio.google.com.</p>
+<h2>7. Quyền của bạn</h2>
+<p>Bạn kiểm soát dữ liệu trên máy (xuất, khôi phục, xóa). Theo pháp luật bảo vệ dữ liệu cá nhân (tại Việt Nam: Luật số 91/2025/QH15), bạn có quyền được biết; đồng ý, không đồng ý hoặc rút lại đồng ý; xem và chỉnh sửa; yêu cầu cung cấp, xóa, hạn chế hoặc phản đối việc xử lý; khiếu nại, tố cáo, khởi kiện, yêu cầu bồi thường; và yêu cầu cơ quan có thẩm quyền bảo vệ dữ liệu của mình. Dữ liệu do Google/Cloudflare xử lý tuân theo chính sách của họ; bạn có thể xóa hoặc tạo lại API key bất kỳ lúc nào tại aistudio.google.com. Gửi yêu cầu hoặc câu hỏi tới: <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a></p>
 
-<h2>6. Thay đổi chính sách</h2>
+<h2>8. Thay đổi chính sách</h2>
 <p>Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ được sửa và nội dung mới có hiệu lực từ phiên bản ứng dụng kế tiếp.</p>
 
-<div class="en">
+<div class="en" lang="en">
 <h1>Privacy Policy (English)</h1>
-<p><b>English AI Tutor</b> has no accounts and no developer-operated servers. Your learning progress and API keys are stored only on your device. When you use AI features, the relevant input (text you type, voice recordings you make for speaking practice, Live conversation or interpretation, content to generate or grade) is sent directly to the Google Gemini API using <i>your own</i> API key, under Google's terms; on Google's free tier Google may use this content to improve its services. If you add a Cloudflare token, image descriptions are sent to Cloudflare Workers AI to create lesson illustrations. Optional PRO subscriptions are sold through Google Play Billing; RevenueCat receives the purchase token, product, expiry, renewal status and an anonymous user ID to verify, renew and restore PRO and for revenue analytics. Card details are handled by Google Play and never reach the app or the developer. The app shows Google AdMob ads, which collect the advertising ID, device information, IP address and ad interactions for ad delivery, measurement and fraud prevention; consent is requested where required (Google UMP) and can be changed in Settings. When you tap 🚩 to report AI content, the reason, your note, the screen name, the reported AI text (API keys masked) and the app version are sent to the developer to improve content filtering and kept for up to 12 months. Permissions: microphone (only when you record), notifications (study reminders), internet. The app is intended for users aged 18+ and is not directed at children. All connections use HTTPS; the developer does not sell data. Delete local data in Settings or by uninstalling; contact <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a> for questions or to delete reports.</p>
+<div class="meta">App <b>English AI Tutor</b> (app ID vn.englishcoach.aitutor) · Developer: <b>TradeScope Apps</b> · Contact: <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a> · Last updated: 16/12/2026</div>
+
+<div class="card"><b>Summary:</b> The app has no accounts. The developer's servers never store your learning progress or API keys. The community library always receives AI-generated learning content, with a hashed installation ID, stored separately for each explanation language. Your learning progress and API keys are stored on your phone, and in your own Google backup if you have backup turned on. When you use AI features, the relevant content (including your name and level, for personalisation) is sent directly to Google Gemini with <i>your own</i> API key. The app shows Google AdMob ads.</div>
+
+<h2>1. Data stored on your device</h2>
+<ul>
+<li>The name you enter, your level, learning goal, 6000-word progress, scores, review schedule, common mistakes, learning and conversation history with the AI teacher, created lessons and your lesson library.</li>
+<li>Your Gemini API key and (if you enter them) your Cloudflare API token / Account ID.</li>
+<li>This data lives in the app's private storage; the developer does not collect it and cannot see it. You can export a backup, or delete your lesson library and API keys in the Profile tab.</li>
+<li>If Google backup is turned on for your phone, Android Backup saves to your own Google account your API keys, the number of free sessions used and a copy of nearly all your learning data (name, profile, progress, conversation history, lessons; no audio), so it can be restored when you reinstall the app or change phones. API keys and the free-session count are also kept in Google Block Store for the same purpose. The developer does not receive these copies and cannot see them.</li>
+</ul>
+
+<h2>2. Data sent to third parties when you use features</h2>
+<table>
+<tr><th>Service</th><th>Data sent</th><th>Purpose</th></tr>
+<tr><td>Google Gemini API<br><a href="https://ai.google.dev/gemini-api/terms">Terms</a> · <a href="https://policies.google.com/privacy">Privacy</a></td><td>Answers and questions you type; voice recordings when you practise speaking, use Live conversation or interpreting; content used to create lessons, grade work or read aloud. For personalisation, the AI teacher also receives your name, level, goal, common mistakes and notes about earlier lessons. Sent with your API key.</td><td>Creating lessons, scoring, conversation, pronunciation. On Google's free tier, Google may use this content to improve its services under Google's terms.</td></tr>
+<tr><td>Cloudflare Workers AI (optional)<br><a href="https://www.cloudflare.com/privacypolicy/">Privacy</a></td><td>A text description of the illustration, with your token.</td><td>Creating lesson illustrations, only if you enter a token.</td></tr>
+<tr><td>Google AdMob<br><a href="https://policies.google.com/technologies/ads">How Google uses advertising data</a></td><td>Advertising ID, device information, IP address and the approximate location derived from it, app and ad interactions, diagnostics and performance data.</td><td>Showing and measuring ads, fraud prevention. Where required, the app asks for your consent (Google UMP); you can change your choice in Profile → Ad privacy, or turn off personalised ads in your phone's Google settings.</td></tr>
+<tr><td>The developer's community lesson library (Cloudflare R2 + D1) – if enabled in your version</td><td>AI-generated educational content is always sent to the library (lessons, listening/speaking/writing exercises, questions, answers, explanations, vocabulary, illustrations, audio), with the explanation language and a one-way hashed random installation ID. The server also receives your library search terms; records that ID with the lesson ID when you open a lesson; records the reason and lesson ID when you report one; and hashes your IP address one-way to fight spam. Chat history, Live calls, recordings/voice, your writing, scores, progress, profile, API keys and login data are never sent. Email addresses in a lesson are replaced with a sample address, lessons containing an API key or your name are not sent, and EXIF data is removed from images. The filter cannot be guaranteed to catch all personal information, so do not put private details into lesson requests.</td><td>Keeps one shared copy per explanation language so learners of the same language can reuse it; download counts, deduplication, spam protection, moderation. Shared content, lesson-opening records and reports are not deleted automatically. To have a lesson removed, tap 🚩 or email the developer.</td></tr><tr><td>Google Play Billing &amp; RevenueCat (when you buy PRO)<br><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments</a> · <a href="https://www.revenuecat.com/privacy">RevenueCat privacy</a></td><td>Google Play purchase token, purchased plan, expiry date and an anonymous user ID created by RevenueCat. No name, email or learning data is sent.</td><td>Verifying, renewing and restoring PRO. Payments are processed by Google Play. Also used for revenue analytics.</td></tr><tr><td>The developer's free-session counter server (Cloudflare) – if enabled in your version</td><td>A one-way hashed device ID (SHA-256 of the Android ID; the original ID is not sent), the feature used (teacher/Live conversation/Live interpreting), the Live call ID and the time. No name, email, API key or conversation content is sent.</td><td>Counting free sessions and preventing abuse. Call IDs are cleared after about 30 days; counters linked to the device code are reset each period but not deleted automatically.</td></tr><tr><td>YouTube (video on getting an API key)<br><a href="https://policies.google.com/privacy">Privacy</a></td><td>IP address, device information and viewing data, only when you open the video.</td><td>Playing the tutorial video inside the app.</td></tr>
+<tr><td>Reporting AI content (when you tap 🚩)</td><td>The reason, your note, the screen name, the text shown on the screen when you report (you can preview it), the app version and the time. Only API keys and tokens are masked, so the text may contain your name, answers or learning content. Reports are sent to the developer through Google Forms or email.</td><td>Helps the developer improve content filtering. There is no automatic deletion: reports are kept until the developer deletes them or you ask for deletion.</td></tr>
+</table>
+<p>All connections use HTTPS. The developer does not sell your data. Google, Cloudflare and RevenueCat may process data on servers outside the country you are in, including outside Vietnam.</p>
+
+<h2>3. Permissions the app requests</h2>
+<ul>
+<li><b>Microphone</b>: only when you tap record for speaking practice, Live conversation or interpreting.</li>
+<li><b>Notifications</b>: reminders to learn new words and review at the times you choose (created on your device).</li>
+<li><b>Internet</b>: to reach the services in section 2.</li>
+</ul>
+
+<h2>4. Data retention and deletion</h2>
+<ul><li>Data on your device is kept until you delete it or uninstall the app. Deleting the lesson library and API keys in the app does not delete your progress, profile or AI teacher history.</li><li>To delete everything: delete the API keys and lesson library in the app, uninstall it, then turn off or delete the backup in your phone's Google backup settings. Otherwise the data may be restored when you reinstall.</li><li>Data on the developer's servers and reports you have sent are not deleted automatically (except hashed IP addresses, about 2 days, and call IDs, about 30 days); they are kept until the developer deletes them or you ask for deletion.</li><li>Send deletion requests to the contact address. Server records are linked only to hashed codes, so we may need to ask for more details and cannot always identify your records.</li><li>Google, RevenueCat, Cloudflare and YouTube keep the data they process under their own policies.</li></ul>
+
+<h2>5. Security</h2>
+<p>Data on your device sits in the private storage Android gives the app, and data in transit uses HTTPS. The developer's servers keep device codes, installation IDs and IP addresses only in one-way hashed form; library administration is protected by a secret token. API keys on your device are not additionally encrypted, so lock your phone screen and replace your key if you lose the phone. No safeguard is completely secure.</p>
+
+<h2>6. Age</h2>
+<p>The app is intended for people aged 18 and over (Google only issues Gemini API keys to people 18+) and is not directed at children.</p>
+
+<h2>7. Your rights</h2>
+<p>You control the data on your device (export, restore, delete). Under personal data protection law (in Vietnam: Law No. 91/2025/QH15) you have the right to be informed; to consent, refuse or withdraw consent; to view and correct; to request provision, deletion or restriction of, or object to, processing; to complain, denounce, sue and claim compensation; and to ask the competent authorities to protect your data. Data processed by Google/Cloudflare follows their policies; you can delete or recreate your API key at any time at aistudio.google.com. Send requests or questions to: <a href="mailto:tradescope.support@gmail.com">tradescope.support@gmail.com</a></p>
+
+<h2>8. Changes to this policy</h2>
+<p>When the policy changes, the date at the top of the page is updated and the new text applies from the next app version.</p>
 </div>
 </main>
 </body>
