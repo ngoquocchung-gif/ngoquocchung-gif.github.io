@@ -1,0 +1,14 @@
+{
+ "stored": "Danh sách yêu thích, cài đặt, số vốn và mức rủi ro bạn nhập để tính khối lượng, nhật ký phân tích, tín hiệu đang theo dõi và cảnh báo giá.",
+ "analytics_data": "Mã phiên bản cài đặt, màn hình và tính năng đã dùng, mã sản phẩm đã mở phân tích hoặc đặt cảnh báo, ngôn ngữ, trạng thái đã mua hay chưa, mẫu máy, phiên bản Android và ứng dụng, quốc gia gần đúng, báo cáo lỗi.",
+ "perm_net": "<b>Internet và trạng thái mạng:</b> tải dữ liệu thị trường, quảng cáo và cấu hình.",
+ "perm_notif": "<b>Thông báo:</b> báo tín hiệu, cảnh báo giá và nhắc lịch kinh tế, được tạo ngay trên điện thoại. Bạn có thể tắt bất cứ lúc nào.",
+ "keep_device": "Dữ liệu trên điện thoại được giữ đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ ứng dụng. Bạn cũng có thể dùng mục \"{c}\" trong tab {t}.",
+ "prem": "Premium bỏ quảng cáo và mở quét toàn thị trường, theo dõi tín hiệu và cảnh báo giá không giới hạn. Có gói thuê bao theo tháng và gói mua một lần.",
+ "t_liability": "Chúng tôi cố gắng để ứng dụng hoạt động ổn định, nhưng ứng dụng phụ thuộc nguồn dữ liệu bên ngoài, mạng và thiết bị nên có thể gián đoạn. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về khoản lỗ từ quyết định giao dịch của bạn. Điều khoản này không hạn chế trách nhiệm của chúng tôi, cũng như quyền của bạn, mà pháp luật không cho phép hạn chế.",
+ "menu_ads": "Tùy chọn quyền riêng tư quảng cáo",
+ "menu_profile": "Cá nhân",
+ "menu_clear": "Xóa nhật ký phân tích",
+ "menu_restore": "Khôi phục giao dịch mua",
+ "prem_h": "Premium (Bỏ quảng cáo)"
+}

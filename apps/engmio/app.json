@@ -1,0 +1,15 @@
+{
+ "name": "Engmio",
+ "package": "vn.englishcoach.aitutor",
+ "category": "education",
+ "color": "#ffd152",
+ "ink": "#2a1d00",
+ "store": "",
+ "formerly": "English AI Tutor",
+ "updated": "2026-12-22",
+ "effective": "2026-12-16",
+ "legacy_anchors": [
+  "english-ai-tutor",
+  "engmio"
+ ]
+}

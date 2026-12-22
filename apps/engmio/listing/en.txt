@@ -1,0 +1,43 @@
+Engmio: English AI Tutor
+
+AI English tutor: 6,000 words by mindmap, live speaking, a new lesson every day.
+
+Engmio is an AI-powered English tutor that explains everything in your own language. Learn vocabulary, speak, listen and review every day on your phone.
+
+🌍 EXPLAINS IN YOUR LANGUAGE
+• The app follows your phone language; 17 languages are fully translated and 40 languages are available
+• Pick one language and the whole app and your AI teacher use it
+• Lessons, dialogues and exercises stay in natural English
+
+🗺️ 6,000 WORDS WITH MINDMAPS
+• 6,000 common words from A1 to C1: 5 groups → 30 topics → 305 branches
+• A 300-day path, about 20 words a day
+• UK and US IPA, examples, word families and confusing words
+• Spaced repetition reminds you right before you forget
+• Recall, mindmap rebuilding, flashcards, quizzes and 5-level listening
+
+📚 A NEW LESSON EVERY DAY
+• Lessons for your level and goal, with dialogues and natural audio
+• Create your own lesson on any topic
+
+🎙️ SPEAK WITH AN AI TEACHER
+• Live voice conversations with teacher Lily or Leo, from A1 to C2
+• Pronunciation feedback and corrections in your language
+• Live voice interpreter between English and your language
+
+👑 ENGMIO PRO (AUTO-RENEWING SUBSCRIPTION)
+• No ads
+• No time limit per call with the AI teacher, Live conversation and Live interpreter (free version: up to 4 minutes per call)
+• Unlocks IELTS & SAT prep and Career English
+• 3-month and 12-month plans. The price is shown before you buy; cancel anytime in Google Play.
+
+🔒 YOUR DATA AND PRIVACY
+• No account needed; progress is saved on the device with backup and restore
+• AI features use your own Google Gemini API key
+• When you use AI features, what you say and write and your study profile (name, level, goal) are sent to Google Gemini with your key
+
+ℹ️ GOOD TO KNOW
+• AI features need a personal Gemini API key. Google gives free keys at aistudio.google.com to people aged 18+, with daily limits. The app shows you how to get one in about 3 minutes.
+• Words, IPA and English examples work offline. Meanings in your language are created by AI the first time you open a word group, then saved on your phone.
+• AI content can be wrong. Report anything inappropriate with the 🚩 button.
+• The free version shows ads, never in the middle of a lesson, a Live session or the interpreter.

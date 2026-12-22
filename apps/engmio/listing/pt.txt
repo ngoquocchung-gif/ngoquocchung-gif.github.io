@@ -1,0 +1,43 @@
+Engmio: English AI Tutor
+
+Tutor de inglês com IA: 6.000 palavras em mapas mentais e conversa ao vivo.
+
+Engmio é um tutor de inglês com inteligência artificial que explica tudo no seu idioma. Aprenda vocabulário, fale, ouça e revise todos os dias pelo celular.
+
+🌍 EXPLICAÇÕES NO SEU IDIOMA
+• O app segue o idioma do celular: 17 idiomas totalmente traduzidos e 40 disponíveis
+• Escolha um idioma e todo o app e o professor de IA passam a usá-lo
+• Aulas, diálogos e exercícios continuam em inglês natural
+
+🗺️ 6.000 PALAVRAS COM MAPAS MENTAIS
+• 6.000 palavras comuns do A1 ao C1: 5 grupos → 30 temas → 305 ramos
+• Um plano de 300 dias, cerca de 20 palavras por dia
+• Pronúncia britânica e americana, exemplos, famílias de palavras e palavras que confundem
+• Revisão espaçada logo antes de você esquecer
+• Lembrança ativa, reconstrução do mapa, flashcards, quizzes e escuta em 5 níveis
+
+📚 UMA AULA NOVA POR DIA
+• Aulas para o seu nível e objetivo, com diálogos e áudio natural
+• Crie suas próprias aulas sobre qualquer tema
+
+🎙️ CONVERSE COM UM PROFESSOR DE IA
+• Conversas por voz ao vivo com Lily ou Leo, do A1 ao C2
+• Correção de pronúncia e de erros no seu idioma
+• Intérprete de voz ao vivo entre o inglês e o seu idioma
+
+👑 ENGMIO PRO (ASSINATURA COM RENOVAÇÃO AUTOMÁTICA)
+• Sem anúncios
+• Sem limite de tempo por chamada com o professor de IA, na conversa ao vivo e no intérprete ao vivo (versão gratuita: até 4 minutos por chamada)
+• Libera Preparação IELTS e SAT e Inglês profissional
+• Planos de 3 e 12 meses. O preço aparece antes da compra; cancele quando quiser no Google Play.
+
+🔒 SEUS DADOS E SUA PRIVACIDADE
+• Sem conta; o progresso fica salvo no aparelho, com backup e restauração
+• Os recursos de IA usam a sua própria chave da Google Gemini API
+• Ao usar os recursos de IA, o que você fala e escreve e o seu perfil de estudo (nome, nível, objetivo) são enviados ao Google Gemini com a sua chave
+
+ℹ️ ANTES DE COMEÇAR
+• Os recursos de IA precisam de uma chave pessoal da Gemini API. O Google oferece a chave grátis em aistudio.google.com para maiores de 18 anos, com limites diários. O app mostra o passo a passo (cerca de 3 minutos).
+• Palavras, pronúncia e exemplos em inglês funcionam offline. Os significados no seu idioma são criados pela IA na primeira vez que você abre um grupo de palavras e ficam salvos no celular.
+• Conteúdo gerado por IA pode ter erros. Denuncie qualquer problema com o botão 🚩.
+• A versão gratuita exibe anúncios, nunca no meio de uma aula, de uma sessão ao vivo ou do intérprete.

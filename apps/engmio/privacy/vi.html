@@ -1,0 +1,44 @@
+<div class="sum"><b>Tóm tắt:</b> Ứng dụng không có tài khoản. Máy chủ của nhà phát triển không lưu tiến độ học hay API key của bạn. Thư viện cộng đồng luôn nhận nội dung học do AI tạo, kèm một mã cài đặt đã mã hóa, lưu riêng theo ngôn ngữ giải thích. Tiến độ học và API key của bạn được lưu trên điện thoại, và trong bản sao lưu Google của chính bạn nếu bạn bật sao lưu. Khi bạn dùng tính năng AI, nội dung liên quan (kể cả tên gọi và trình độ để cá nhân hóa) được gửi thẳng tới Google Gemini bằng API key <i>của chính bạn</i>. Ứng dụng hiển thị quảng cáo Google AdMob.</div>
+
+<h2>1. Dữ liệu lưu trên thiết bị của bạn</h2>
+<ul>
+<li>Tên gọi bạn nhập, trình độ, mục tiêu học, tiến độ 6000 từ, điểm số, lịch ôn, lỗi hay gặp, lịch sử học và trò chuyện với giáo viên AI, bài học đã tạo và kho bài.</li>
+<li>Gemini API key và (nếu bạn nhập) Cloudflare API token / Account ID.</li>
+<li>Dữ liệu này nằm trong bộ nhớ riêng của ứng dụng, nhà phát triển không thu thập và không xem được. Bạn có thể xuất bản sao lưu hoặc xóa kho bài và API key trong tab Cá nhân.</li>
+<li>Nếu bạn bật sao lưu của Google trên điện thoại, Android Backup lưu vào tài khoản Google của bạn API key, số lượt miễn phí đã dùng và một bản sao gần như toàn bộ dữ liệu học (tên gọi, hồ sơ, tiến độ, lịch sử trò chuyện, bài học; không gồm audio) để khôi phục khi bạn cài lại ứng dụng hoặc đổi máy. API key và số lượt miễn phí còn được giữ trong Google Block Store cho cùng mục đích. Nhà phát triển không nhận và không xem được các bản này.</li>
+</ul>
+
+<h2>2. Dữ liệu gửi tới bên thứ ba khi bạn dùng tính năng</h2>
+<table>
+<tr><th>Dịch vụ</th><th>Dữ liệu gửi đi</th><th>Mục đích</th></tr>
+<tr><td>Google Gemini API<br><a href="https://ai.google.dev/gemini-api/terms">Điều khoản</a> · <a href="https://policies.google.com/privacy">Quyền riêng tư</a></td><td>Câu trả lời, câu hỏi bạn nhập; bản ghi giọng nói khi bạn luyện nói, hội thoại Live, phiên dịch; nội dung cần tạo bài, chấm bài, đọc thành tiếng. Để cá nhân hóa, giáo viên AI còn nhận tên gọi, trình độ, mục tiêu, lỗi hay gặp và ghi nhớ về các buổi học trước. Gửi kèm API key của bạn.</td><td>Tạo bài học, chấm điểm, hội thoại, phát âm. Với gói miễn phí của Google, Google có thể dùng nội dung để cải thiện dịch vụ theo điều khoản của Google.</td></tr>
+<tr><td>Cloudflare Workers AI (tùy chọn)<br><a href="https://www.cloudflare.com/privacypolicy/">Quyền riêng tư</a></td><td>Mô tả bằng chữ của ảnh minh họa, kèm token của bạn.</td><td>Tạo ảnh minh họa cho bài học, chỉ khi bạn nhập token.</td></tr>
+<tr><td>Google AdMob<br><a href="https://policies.google.com/technologies/ads">Cách Google dùng dữ liệu quảng cáo</a></td><td>Mã nhận dạng quảng cáo (Advertising ID), thông tin thiết bị, địa chỉ IP và vị trí gần đúng suy ra từ IP, tương tác với ứng dụng và quảng cáo, dữ liệu chẩn đoán và hiệu suất.</td><td>Hiển thị và đo lường quảng cáo, chống gian lận. Ở khu vực yêu cầu, ứng dụng hỏi sự đồng ý của bạn (Google UMP); bạn đổi lựa chọn trong Cá nhân → Quyền riêng tư quảng cáo, hoặc tắt quảng cáo cá nhân hóa trong cài đặt Google của điện thoại.</td></tr>
+<tr><td>Firebase Remote Config (Google)<br><a href="https://firebase.google.com/support/privacy">Quyền riêng tư</a></td><td>Mã cài đặt Firebase, địa chỉ IP, ngôn ngữ, quốc gia, múi giờ, phiên bản ứng dụng và Android.</td><td>Nhận cấu hình từ xa của nhà phát triển, ví dụ bật hoặc tắt quảng cáo. Không gửi nội dung học tập.</td></tr>
+<tr><td>Thư viện bài học cộng đồng của nhà phát triển (Cloudflare R2 + D1)</td><td>Nội dung giáo dục do AI tạo luôn được gửi lên thư viện (bài học, bài luyện nghe/nói/viết, câu hỏi, đáp án, giải thích, từ vựng, ảnh minh họa, audio), kèm ngôn ngữ giải thích và một mã cài đặt ngẫu nhiên đã mã hóa một chiều. Máy chủ còn nhận từ khóa bạn tìm trong thư viện; ghi mã đó cùng mã bài khi bạn mở một bài; ghi lý do và mã bài khi bạn báo cáo; mã hóa một chiều địa chỉ IP để chống spam. Không gửi lịch sử trò chuyện, cuộc gọi Live, ghi âm/giọng nói, bài viết của bạn, điểm số, tiến độ, hồ sơ, API key hay thông tin đăng nhập. Email trong bài được thay bằng email mẫu, bài có khóa API hoặc tên của bạn không được gửi, ảnh được xóa EXIF. Bộ lọc không bảo đảm phát hiện mọi thông tin cá nhân, vì vậy đừng đưa thông tin riêng vào yêu cầu tạo bài.</td><td>Lưu một bản dùng chung theo ngôn ngữ giải thích để người học cùng ngôn ngữ dùng lại; đếm lượt tải, chống trùng, chống spam, kiểm duyệt. Nội dung đã chia sẻ, lịch sử mở bài và báo cáo chưa tự xóa. Muốn gỡ một bài, hãy bấm 🚩 hoặc email nhà phát triển.</td></tr><tr><td>Google Play Billing &amp; RevenueCat (khi mua gói PRO)<br><a href="https://www.revenuecat.com/privacy">Quyền riêng tư RevenueCat</a></td><td>Mã giao dịch Google Play, gói đã mua, thời hạn, một mã người dùng ẩn danh do RevenueCat tạo. Không gửi tên, email hay dữ liệu học tập.</td><td>Xác nhận, gia hạn và khôi phục gói PRO. Thanh toán do Google Play xử lý. Cũng dùng để thống kê doanh thu.</td></tr><tr><td>Máy chủ đếm lượt miễn phí của nhà phát triển (Cloudflare)</td><td>Mã máy đã mã hóa một chiều (SHA-256 của Android ID, không gửi mã gốc), tính năng dùng (giáo viên/Hội thoại Live/Phiên dịch Live), mã cuộc gọi Live và thời điểm. Không gửi tên, email, API key hay nội dung hội thoại.</td><td>Đếm lượt miễn phí và chống gian lận. Mã cuộc gọi được dọn sau khoảng 30 ngày; bộ đếm theo mã máy được đặt lại theo chu kỳ nhưng chưa tự xóa.</td></tr>
+<tr><td>YouTube (video hướng dẫn lấy API key)<br><a href="https://policies.google.com/privacy">Quyền riêng tư</a></td><td>Địa chỉ IP, thông tin thiết bị và dữ liệu xem, chỉ khi bạn mở video.</td><td>Phát video hướng dẫn trong ứng dụng.</td></tr>
+<tr><td>Báo cáo nội dung AI (khi bạn bấm 🚩)</td><td>Lý do, ghi chú của bạn, tên màn hình, đoạn chữ đang hiện trên màn hình lúc báo cáo (bạn xem trước được), phiên bản ứng dụng và thời điểm. Chỉ API key và token được che, nên đoạn chữ có thể chứa tên, câu trả lời hoặc nội dung học của bạn. Báo cáo được gửi cho nhà phát triển qua Google Forms hoặc email.</td><td>Giúp nhà phát triển cải thiện bộ lọc nội dung. Chưa có cơ chế tự xóa: báo cáo được giữ tới khi nhà phát triển xóa hoặc bạn yêu cầu xóa.</td></tr>
+</table>
+<p>Mọi kết nối dùng HTTPS. Nhà phát triển không bán dữ liệu của bạn. Google, Cloudflare và RevenueCat có thể xử lý dữ liệu trên máy chủ đặt ngoài quốc gia bạn đang ở, kể cả ngoài Việt Nam.</p>
+
+<h2>3. Quyền ứng dụng yêu cầu</h2>
+<ul>
+<li><b>Micro</b>: chỉ khi bạn bấm ghi âm để luyện nói, hội thoại Live hoặc phiên dịch.</li>
+<li><b>Thông báo</b>: nhắc học từ mới và ôn tập theo giờ bạn chọn (tạo ngay trên máy).</li>
+<li><b>Internet</b>: gọi các dịch vụ ở mục 2.</li>
+</ul>
+
+<h2>4. Lưu giữ và xóa dữ liệu</h2>
+<ul><li>Dữ liệu trên máy được giữ tới khi bạn xóa hoặc gỡ ứng dụng. Xóa kho bài và API key trong ứng dụng không xóa tiến độ, hồ sơ hay lịch sử học với giáo viên AI.</li><li>Muốn xóa toàn bộ: xóa API key và kho bài trong ứng dụng, gỡ ứng dụng, rồi tắt hoặc xóa bản sao lưu trong phần sao lưu Google của điện thoại. Nếu không, dữ liệu có thể được khôi phục khi cài lại.</li><li>Dữ liệu trên máy chủ của nhà phát triển và báo cáo đã gửi chưa có cơ chế tự xóa (trừ địa chỉ IP đã mã hóa, khoảng 2 ngày, và mã cuộc gọi, khoảng 30 ngày); được giữ tới khi nhà phát triển xóa hoặc bạn yêu cầu xóa.</li><li>Gửi yêu cầu xóa tới địa chỉ liên hệ. Bản ghi trên máy chủ chỉ gắn với mã đã mã hóa, nên có thể chúng tôi cần hỏi thêm và không phải lúc nào cũng xác định được bản ghi của bạn.</li><li>Google, RevenueCat, Cloudflare và YouTube giữ dữ liệu họ xử lý theo chính sách của họ.</li></ul>
+
+<h2>5. Bảo mật</h2>
+<p>Dữ liệu trên máy nằm trong vùng lưu riêng mà Android dành cho ứng dụng, dữ liệu truyền đi dùng HTTPS. Máy chủ của nhà phát triển chỉ lưu mã máy, mã cài đặt và địa chỉ IP ở dạng mã hóa một chiều; phần quản trị thư viện được bảo vệ bằng mã bí mật. API key trên máy không được mã hóa thêm, vì vậy hãy khóa màn hình điện thoại và đổi key nếu mất máy. Không biện pháp nào an toàn tuyệt đối.</p>
+
+<h2>6. Độ tuổi</h2>
+<p>Ứng dụng dành cho người từ 18 tuổi trở lên (Google chỉ cấp Gemini API key cho người từ 18 tuổi) và không hướng tới trẻ em.</p>
+
+<h2>7. Quyền của bạn</h2>
+<p>Bạn kiểm soát dữ liệu trên máy (xuất, khôi phục, xóa). Theo pháp luật bảo vệ dữ liệu cá nhân (tại Việt Nam: Luật số 91/2025/QH15), bạn có quyền được biết; đồng ý, không đồng ý hoặc rút lại đồng ý; xem và chỉnh sửa; yêu cầu cung cấp, xóa, hạn chế hoặc phản đối việc xử lý; khiếu nại, tố cáo, khởi kiện, yêu cầu bồi thường; và yêu cầu cơ quan có thẩm quyền bảo vệ dữ liệu của mình. Dữ liệu do Google/Cloudflare xử lý tuân theo chính sách của họ; bạn có thể xóa hoặc tạo lại API key bất kỳ lúc nào tại aistudio.google.com. Gửi yêu cầu hoặc câu hỏi tới: <a href="mailto:{email}">{email}</a></p>
+
+<h2>8. Thay đổi chính sách</h2>
+<p>Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ được sửa và nội dung mới có hiệu lực từ phiên bản ứng dụng kế tiếp.</p>

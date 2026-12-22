@@ -1,0 +1,9 @@
+Tên app trên Google Play
+
+Mô tả ngắn, tối đa 80 ký tự.
+
+Mô tả đầy đủ, dán nguyên từ Google Play.
+
+TIÊU ĐỀ MỤC
+• Ý thứ nhất
+• Ý thứ hai

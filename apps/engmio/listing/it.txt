@@ -1,0 +1,43 @@
+Engmio: English AI Tutor
+
+Tutor d'inglese IA: 6.000 parole con mappe mentali, conversazione dal vivo.
+
+Engmio è un tutor d'inglese con intelligenza artificiale che ti spiega tutto nella tua lingua. Impara il lessico, parla, ascolta e ripassa ogni giorno dal telefono.
+
+🌍 SPIEGAZIONI NELLA TUA LINGUA
+• L'app segue la lingua del telefono: 17 lingue tradotte completamente, 40 disponibili
+• Scegli una lingua: tutta l'app e l'insegnante IA la usano
+• Lezioni, dialoghi ed esercizi restano in inglese naturale
+
+🗺️ 6.000 PAROLE CON MAPPE MENTALI
+• 6.000 parole comuni dall'A1 al C1: 5 gruppi → 30 argomenti → 305 rami
+• Un percorso di 300 giorni, circa 20 parole al giorno
+• Pronuncia britannica e americana, esempi, famiglie di parole e parole che si confondono
+• Ripasso dilazionato proprio prima che tu dimentichi
+• Richiamo attivo, ricostruzione della mappa, flashcard, quiz e ascolto su 5 livelli
+
+📚 UNA LEZIONE NUOVA OGNI GIORNO
+• Lezioni per il tuo livello e obiettivo, con dialoghi e audio naturale
+• Crea lezioni tue su qualsiasi argomento
+
+🎙️ PARLA CON UN INSEGNANTE IA
+• Conversazioni vocali dal vivo con Lily o Leo, dall'A1 al C2
+• Correzione di pronuncia ed errori nella tua lingua
+• Interprete vocale dal vivo tra l'inglese e la tua lingua
+
+👑 ENGMIO PRO (ABBONAMENTO A RINNOVO AUTOMATICO)
+• Niente pubblicità
+• Nessun limite di tempo per chiamata con l'insegnante IA, la conversazione dal vivo e l'interprete dal vivo (versione gratuita: fino a 4 minuti per chiamata)
+• Sblocca Preparazione IELTS e SAT e Inglese professionale
+• Piani da 3 e 12 mesi. Il prezzo è mostrato prima dell'acquisto; annulli quando vuoi su Google Play.
+
+🔒 I TUOI DATI E LA TUA PRIVACY
+• Nessun account; i progressi sono salvati sul dispositivo, con backup e ripristino
+• Le funzioni IA usano la tua chiave Google Gemini API
+• Quando usi le funzioni IA, ciò che dici e scrivi e il tuo profilo di studio (nome, livello, obiettivo) vengono inviati a Google Gemini con la tua chiave
+
+ℹ️ DA SAPERE
+• Le funzioni IA richiedono una chiave Gemini API personale. Google la offre gratis su aistudio.google.com ai maggiori di 18 anni, con limiti giornalieri. L'app ti guida passo passo (circa 3 minuti).
+• Parole, pronuncia ed esempi in inglese funzionano offline. I significati nella tua lingua li crea l'IA la prima volta che apri un gruppo di parole e restano salvati sul telefono.
+• I contenuti generati dall'IA possono contenere errori. Segnalali con il pulsante 🚩.
+• La versione gratuita mostra annunci, mai a metà di una lezione, di una sessione dal vivo o dell'interprete.

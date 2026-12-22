@@ -1,0 +1,9 @@
+App name on Google Play
+
+Short description, up to 80 characters.
+
+Full description, pasted from Google Play.
+
+SECTION HEADING
+• First point
+• Second point

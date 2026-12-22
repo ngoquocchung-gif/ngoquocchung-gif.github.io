@@ -1,0 +1,184 @@
+{
+ "name": "Aupip",
+ "package": "com.tradescope.app",
+ "category": "finance",
+ "color": "#142150",
+ "ink": "#ffffff",
+ "store": "",
+ "formerly": "TradeScope",
+ "updated": "2026-12-22",
+ "effective": "2026-12-22",
+ "legacy_anchors": [
+  "tradescope",
+  "tradescope-en",
+  "aupip"
+ ],
+ "services": {
+  "market": {
+   "name": "Yahoo Finance, Binance, Swissquote, Forex Factory, Google News"
+  }
+ },
+ "privacy": [
+  {
+   "summary": "sum"
+  },
+  {
+   "h": "h_stored",
+   "list": [
+    "@stored",
+    "noask",
+    "backup"
+   ]
+  },
+  {
+   "h": "h_sent",
+   "table": [
+    "market",
+    "admob",
+    "analytics",
+    "config",
+    "billing"
+   ],
+   "text": [
+    "consent",
+    "abroad"
+   ]
+  },
+  {
+   "h": "h_perm",
+   "list": [
+    "@perm_net",
+    "@perm_notif",
+    "perm_adid"
+   ]
+  },
+  {
+   "h": "h_keep",
+   "list": [
+    "@keep_device",
+    "keep_backup",
+    "keep_others",
+    "keep_request"
+   ]
+  },
+  {
+   "h": "h_sec",
+   "text": [
+    "security"
+   ]
+  },
+  {
+   "h": "h_age",
+   "text": [
+    "age"
+   ]
+  },
+  {
+   "h": "h_rights",
+   "text": [
+    "rights"
+   ]
+  },
+  {
+   "h": "h_changes",
+   "text": [
+    "changes"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "summary": "t_intro",
+   "plain": true
+  },
+  {
+   "h": "t_h_age",
+   "text": [
+    "t_age"
+   ]
+  },
+  {
+   "h": "@adv_h",
+   "list": [
+    "@adv1",
+    "@adv2",
+    "@adv3",
+    "@adv4"
+   ]
+  },
+  {
+   "h": "@data_h",
+   "list": [
+    "@data1",
+    "@data2",
+    "@data3"
+   ]
+  },
+  {
+   "h": "t_h_free",
+   "text": [
+    "t_free"
+   ]
+  },
+  {
+   "h": "@prem_h",
+   "list": [
+    "@prem",
+    "t_renew",
+    "t_cancel",
+    "t_once",
+    "t_price",
+    "t_pricechange",
+    "t_refund",
+    "t_refund_once",
+    "t_restore"
+   ]
+  },
+  {
+   "h": "t_h_dont",
+   "list": [
+    "t_dont_law",
+    "t_dont_fake",
+    "@t_dont_resell",
+    "t_dont_copy"
+   ]
+  },
+  {
+   "h": "t_h_ip",
+   "text": [
+    "t_ip"
+   ]
+  },
+  {
+   "h": "t_h_privacy",
+   "text": [
+    "t_privacy"
+   ]
+  },
+  {
+   "h": "t_h_end",
+   "list": [
+    "t_end",
+    "t_refund_unused"
+   ]
+  },
+  {
+   "h": "t_h_resp",
+   "text": [
+    "@t_liability"
+   ]
+  },
+  {
+   "h": "t_h_changes",
+   "text": [
+    "t_changes"
+   ]
+  },
+  {
+   "h": "t_h_law",
+   "text": [
+    "t_law"
+   ]
+  }
+ ]
+}

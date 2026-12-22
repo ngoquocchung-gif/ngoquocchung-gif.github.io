@@ -1,0 +1,43 @@
+Engmio: English AI Tutor
+
+KI-Englischtutor: 6.000 Wörter als Mindmap, Live-Sprechen, tägliche Lektionen.
+
+Engmio ist ein KI-Englischtutor, der dir alles in deiner Sprache erklärt. Lerne Wortschatz, sprich, hör zu und wiederhole jeden Tag auf deinem Handy.
+
+🌍 ERKLÄRUNGEN IN DEINER SPRACHE
+• Die App folgt der Sprache deines Handys: 17 Sprachen vollständig übersetzt, 40 verfügbar
+• Eine Sprache wählen – die ganze App und die KI-Lehrkraft nutzen sie
+• Lektionen, Dialoge und Übungen bleiben in natürlichem Englisch
+
+🗺️ 6.000 WÖRTER ALS MINDMAP
+• 6.000 häufige Wörter von A1 bis C1: 5 Gruppen → 30 Themen → 305 Zweige
+• Ein Lernweg über 300 Tage, etwa 20 Wörter pro Tag
+• Britische und amerikanische Lautschrift, Beispiele, Wortfamilien und leicht verwechselbare Wörter
+• Verteilte Wiederholung kurz bevor du vergisst
+• Aktives Erinnern, Mindmap-Nachbau, Karteikarten, Quiz und Hörtraining in 5 Stufen
+
+📚 JEDEN TAG EINE NEUE LEKTION
+• Lektionen passend zu Niveau und Ziel, mit Dialogen und natürlichem Audio
+• Eigene Lektionen zu jedem Thema erstellen
+
+🎙️ SPRICH MIT EINER KI-LEHRKRAFT
+• Live-Gespräche per Sprache mit Lily oder Leo, von A1 bis C2
+• Feedback zu Aussprache und Fehlern in deiner Sprache
+• Live-Sprachdolmetscher zwischen Englisch und deiner Sprache
+
+👑 ENGMIO PRO (AUTOMATISCH VERLÄNGERTES ABO)
+• Keine Werbung
+• Kein Zeitlimit pro Anruf mit der KI-Lehrkraft, beim Live-Gespräch und beim Live-Dolmetscher (kostenlose Version: höchstens 4 Minuten pro Anruf)
+• Schaltet IELTS- & SAT-Vorbereitung und Berufsenglisch frei
+• Abos für 3 und 12 Monate. Der Preis wird vor dem Kauf angezeigt; jederzeit in Google Play kündbar.
+
+🔒 DEINE DATEN UND DATENSCHUTZ
+• Kein Konto nötig; der Fortschritt wird auf dem Gerät gespeichert, mit Sicherung und Wiederherstellung
+• KI-Funktionen nutzen deinen eigenen Google-Gemini-API-Schlüssel
+• Wenn du KI-Funktionen nutzt, werden deine gesprochenen und geschriebenen Inhalte und dein Lernprofil (Name, Niveau, Ziel) mit deinem Schlüssel an Google Gemini gesendet
+
+ℹ️ GUT ZU WISSEN
+• Für KI-Funktionen brauchst du einen persönlichen Gemini-API-Schlüssel. Google stellt ihn unter aistudio.google.com kostenlos für Personen ab 18 Jahren bereit, mit Tageslimits. Die App erklärt es Schritt für Schritt (etwa 3 Minuten).
+• Wörter, Lautschrift und englische Beispiele funktionieren offline. Bedeutungen in deiner Sprache erstellt die KI beim ersten Öffnen einer Wortgruppe und speichert sie auf dem Handy.
+• KI-Inhalte können Fehler enthalten. Melde Unpassendes mit der Schaltfläche 🚩.
+• Die kostenlose Version zeigt Werbung, aber nie mitten in einer Lektion, einem Live-Gespräch oder beim Dolmetschen.

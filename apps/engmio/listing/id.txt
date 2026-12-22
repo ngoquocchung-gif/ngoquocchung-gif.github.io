@@ -1,0 +1,43 @@
+Engmio: English AI Tutor
+
+Tutor bahasa Inggris AI: 6.000 kata dengan mindmap, latihan bicara langsung.
+
+Engmio adalah tutor bahasa Inggris berbasis AI yang menjelaskan semuanya dalam bahasamu. Belajar kosakata, berbicara, mendengar, dan mengulang setiap hari di ponsel.
+
+🌍 PENJELASAN DALAM BAHASAMU
+• Aplikasi mengikuti bahasa ponsel: 17 bahasa diterjemahkan penuh, 40 bahasa tersedia
+• Pilih satu bahasa, seluruh aplikasi dan guru AI memakainya
+• Pelajaran, dialog, dan latihan tetap dalam bahasa Inggris yang alami
+
+🗺️ 6.000 KATA DENGAN MINDMAP
+• 6.000 kata umum dari A1 sampai C1: 5 kelompok → 30 topik → 305 cabang
+• Rencana 300 hari, sekitar 20 kata per hari
+• IPA Inggris dan Amerika, contoh kalimat, keluarga kata, dan kata yang sering tertukar
+• Pengulangan berjarak tepat sebelum kamu lupa
+• Mengingat aktif, menyusun ulang mindmap, kartu kata, kuis, dan latihan mendengar 5 tingkat
+
+📚 PELAJARAN BARU SETIAP HARI
+• Pelajaran sesuai level dan tujuanmu, dengan dialog dan audio alami
+• Buat pelajaranmu sendiri tentang topik apa pun
+
+🎙️ BICARA DENGAN GURU AI
+• Percakapan suara langsung dengan Lily atau Leo, dari A1 sampai C2
+• Masukan pelafalan dan koreksi kesalahan dalam bahasamu
+• Penerjemah suara langsung antara bahasa Inggris dan bahasamu
+
+👑 ENGMIO PRO (LANGGANAN DIPERPANJANG OTOMATIS)
+• Tanpa iklan
+• Tanpa batas waktu per panggilan dengan guru AI, percakapan langsung, dan penerjemah langsung (versi gratis: maksimal 4 menit per panggilan)
+• Membuka Persiapan IELTS & SAT dan Bahasa Inggris Karier
+• Paket 3 bulan dan 12 bulan. Harga ditampilkan sebelum kamu membeli; batalkan kapan saja di Google Play.
+
+🔒 DATA DAN PRIVASIMU
+• Tanpa akun; kemajuan tersimpan di perangkat, dengan cadangan dan pemulihan
+• Fitur AI memakai kunci Google Gemini API milikmu sendiri
+• Saat kamu memakai fitur AI, ucapan, tulisan, dan profil belajarmu (nama, level, tujuan) dikirim ke Google Gemini dengan kuncimu
+
+ℹ️ PERLU DIKETAHUI
+• Fitur AI membutuhkan kunci Gemini API pribadi. Google memberikannya gratis di aistudio.google.com untuk usia 18 tahun ke atas, dengan batas harian. Aplikasi memandu langkah demi langkah (sekitar 3 menit).
+• Kata, IPA, dan contoh bahasa Inggris bisa dipakai offline. Arti dalam bahasamu dibuat oleh AI saat pertama kali kamu membuka kelompok kata, lalu disimpan di ponsel.
+• Konten buatan AI bisa keliru. Laporkan konten yang tidak pantas dengan tombol 🚩.
+• Versi gratis menampilkan iklan, tetapi tidak di tengah pelajaran, sesi langsung, atau penerjemah.

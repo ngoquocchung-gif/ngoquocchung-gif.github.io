@@ -1,0 +1,111 @@
+{
+ "name": "TradeScope Apps",
+ "url": "https://ngoquocchung-gif.github.io",
+ "email": "tradescope.support@gmail.com",
+ "default": "en",
+ "per_page": 60,
+ "languages": [
+  {
+   "code": "en",
+   "tag": "en",
+   "name": "English"
+  },
+  {
+   "code": "vi",
+   "tag": "vi",
+   "name": "Tiếng Việt"
+  },
+  {
+   "code": "es",
+   "tag": "es",
+   "name": "Español"
+  },
+  {
+   "code": "pt",
+   "tag": "pt-BR",
+   "name": "Português (Brasil)"
+  },
+  {
+   "code": "fr",
+   "tag": "fr",
+   "name": "Français"
+  },
+  {
+   "code": "de",
+   "tag": "de",
+   "name": "Deutsch"
+  },
+  {
+   "code": "it",
+   "tag": "it",
+   "name": "Italiano"
+  },
+  {
+   "code": "pl",
+   "tag": "pl",
+   "name": "Polski"
+  },
+  {
+   "code": "ru",
+   "tag": "ru",
+   "name": "Русский"
+  },
+  {
+   "code": "tr",
+   "tag": "tr",
+   "name": "Türkçe"
+  },
+  {
+   "code": "id",
+   "tag": "id",
+   "name": "Bahasa Indonesia"
+  },
+  {
+   "code": "ar",
+   "tag": "ar",
+   "name": "العربية"
+  },
+  {
+   "code": "hi",
+   "tag": "hi",
+   "name": "हिन्दी"
+  },
+  {
+   "code": "th",
+   "tag": "th",
+   "name": "ไทย"
+  },
+  {
+   "code": "ja",
+   "tag": "ja",
+   "name": "日本語"
+  },
+  {
+   "code": "ko",
+   "tag": "ko",
+   "name": "한국어"
+  },
+  {
+   "code": "zh-cn",
+   "tag": "zh-Hans",
+   "name": "简体中文"
+  },
+  {
+   "code": "zh-tw",
+   "tag": "zh-Hant",
+   "name": "繁體中文"
+  }
+ ],
+ "categories": [
+  "education",
+  "finance",
+  "games",
+  "tools",
+  "lifestyle",
+  "entertainment"
+ ],
+ "redirects": {
+  "privacy-policy-vi.html": "/aupip/privacy/vi/",
+  "privacy-policy-english-ai-tutor.html": "/engmio/privacy/"
+ }
+}
