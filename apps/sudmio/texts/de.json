@@ -1,0 +1,22 @@
+{
+ "stored": "Das laufende Spiel, Ergebnisse, Zeiten, Serien, Erfolge, Tipp-Vorrat, Einstellungen und Uhrzeit der Erinnerung.",
+ "analytics_data": "App-Instanz-ID, Spielmodus und Schwierigkeit, Ergebnis, Zeit, Fehler und benutzte Tipps, Serien und Erfolge, geöffnete Ansichten und Angebote, angezeigte Werbung und ihr geschätzter Wert, ob du Premium besitzt, Sprache, Gerätemodell, Android- und App-Version, ungefähres Land, Absturzberichte.",
+ "consent": "Wo das Gesetz es verlangt (etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz), zeigt die App ein Einwilligungsformular, bevor sie Werbung anfordert. Wenn „Datenschutz bei Werbung“ unter Einstellungen erscheint, kannst du deine Wahl dort ändern. Du kannst deine Werbe-ID auch in den Android-Einstellungen zurücksetzen oder löschen.",
+ "measure": "Nutzungsstatistik und Absturzberichte kannst du jederzeit mit „Nutzungsdaten teilen“ unter Einstellungen ausschalten. In den oben genannten Gebieten bleiben sie aus, bis du zustimmst.",
+ "share": "Wenn du ein Ergebnis teilst, gehen Bild und Text nur an die App, die du auswählst. Wenn du uns schreibst, erhalten wir deine Adresse und Nachricht und nutzen sie nur für die Antwort.",
+ "perm_net": "<b>Internet und Netzwerkstatus:</b> Werbung, Fernkonfiguration und Nutzungsstatistik. Du kannst ohne Verbindung spielen.",
+ "perm_notif": "<b>Mitteilungen und Start nach Neustart:</b> nur für die tägliche Erinnerung, die du selbst einschaltest. Erinnerungen werden auf deinem Telefon erstellt und lassen sich jederzeit ausschalten.",
+ "keep_device": "Daten auf deinem Telefon bleiben, bis du die App-Daten löschst oder die App deinstallierst.",
+ "age": "{n} ist für Personen ab 13 Jahren und richtet sich nicht an Kinder unter 13. Wenn das Recht an deinem Wohnort ein höheres Alter für die Einwilligung in die Datenverarbeitung vorsieht, muss ein Elternteil oder Vormund zustimmen. Wenn du glaubst, dass ein Kind unter 13 uns Daten gesendet hat, schreibe an {m}.",
+ "t_age": "Du musst mindestens 13 Jahre alt sein, um die App zu nutzen. Bist du an deinem Wohnort noch nicht volljährig, muss ein Elternteil oder Vormund diesen Bedingungen und jedem Kauf zustimmen.",
+ "hints_h": "Tipps und Belohnungen",
+ "hints": "Tipps sind reine Spielgegenstände. Sie können nicht mit Geld gekauft, in Geld getauscht oder übertragen werden und gehen verloren, wenn du die App-Daten ohne Sicherung löschst. Eine Werbung mit Belohnung gibt sie erst, wenn du lange genug zugesehen hast. Die Mengen können sich in einer neuen Version ändern.",
+ "prem": "Wenn Premium in der App angeboten wird, ist es ein einmaliger Kauf, der Werbung entfernt und unbegrenzte Tipps, alle Designs und alle vergangenen Tagesaufgaben bietet. Du kannst auch ohne Premium spielen.",
+ "t_once": "Du zahlst einmal. Es gibt kein Abo und keine Verlängerung.",
+ "t_end": "Du kannst die Nutzung jederzeit beenden, indem du die App deinstallierst.",
+ "t_changes": "Neue Fassungen erscheinen auf dieser Seite mit dem Datum ihres Inkrafttretens. Änderungen gelten nicht rückwirkend und schmälern nichts, wofür du bezahlt hast. Wenn du nicht einverstanden bist, kannst du die Nutzung beenden.",
+ "t_liability": "Wir arbeiten daran, dass die App stabil läuft und die Rätsel stimmen. Trotzdem kann sie unterbrochen werden oder Fehler enthalten, und Spieldaten können verloren gehen, wenn dein Telefon ausfällt oder du die App ohne Sicherung löschst. Soweit das Gesetz es erlaubt, haften wir nicht für solche Verluste. Nichts hier beschränkt eine Haftung von uns oder ein Recht von dir, das gesetzlich nicht beschränkt werden darf.",
+ "prem_h": "Premium",
+ "menu_ads": "Datenschutz bei Werbung",
+ "menu_restore": "Kauf wiederherstellen"
+}

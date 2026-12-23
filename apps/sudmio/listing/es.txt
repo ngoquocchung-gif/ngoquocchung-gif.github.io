@@ -1,0 +1,16 @@
+Sudmio: Sudoku
+
+Resuelve un sudoku y nueve puntos forman una insignia única.
+
+Cada número de Sudmio tiene su propio punto. Al terminar un sudoku, los nueve puntos encajan en una insignia que solo ese sudoku puede crear.
+
+QUÉ INCLUYE
+• 6 niveles, desde los primeros pasos hasta XY-Wing y Swordfish
+• Un desafío nuevo cada día, con medallas mensuales
+• Un viaje de 100 niveles en 5 capítulos
+• Pistas que explican el siguiente paso, no solo la respuesta
+• Notas, deshacer, rehacer y control de errores ajustable
+• 32 logros, 9 temas, claro y oscuro
+• 15 idiomas, sin conexión y sin cuenta
+
+Gratis, con anuncios.

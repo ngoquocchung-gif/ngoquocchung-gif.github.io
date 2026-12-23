@@ -1,0 +1,16 @@
+Sudmio: Sudoku
+
+Resolva um sudoku e nove pontos formam um emblema só dele.
+
+Cada número do Sudmio tem seu próprio ponto. Ao terminar um sudoku, os nove pontos se encaixam em um emblema que só aquele sudoku cria.
+
+O QUE VOCÊ TEM
+• 6 níveis, dos primeiros passos a XY-Wing e Swordfish
+• Um novo desafio por dia, com medalhas mensais
+• Uma jornada de 100 níveis em 5 capítulos
+• Dicas que explicam o próximo passo, não só a resposta
+• Notas, desfazer, refazer e verificação de erros ajustável
+• 32 conquistas, 9 temas, claro e escuro
+• 15 idiomas, funciona offline, sem conta
+
+Grátis, com anúncios.

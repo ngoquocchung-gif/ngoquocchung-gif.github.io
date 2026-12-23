@@ -1,0 +1,22 @@
+{
+ "stored": "Ván đang chơi, kết quả, thời gian, chuỗi ngày, thành tích, số gợi ý trong ví, cài đặt và giờ nhắc chơi.",
+ "analytics_data": "Mã phiên bản cài đặt, chế độ và độ khó đã chơi, kết quả, thời gian, số lỗi và gợi ý đã dùng, chuỗi ngày và thành tích, màn hình và lời mời đã mở, quảng cáo đã hiện và giá trị ước tính, trạng thái đã mua Premium hay chưa, ngôn ngữ, mẫu máy, phiên bản Android và ứng dụng, quốc gia gần đúng, báo cáo lỗi.",
+ "consent": "Tại những nơi luật yêu cầu (như Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ), ứng dụng hiện biểu mẫu xin đồng ý trước khi yêu cầu bất kỳ quảng cáo nào. Khi mục \"Quyền riêng tư quảng cáo\" xuất hiện trong Cài đặt, bạn có thể đổi lựa chọn ở đó. Bạn cũng có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt của Android.",
+ "measure": "Bạn có thể tắt thống kê sử dụng và báo cáo lỗi bất cứ lúc nào bằng mục \"Gửi dữ liệu sử dụng\" trong Cài đặt. Tại những nơi nêu trên, các mục này tắt cho tới khi bạn đồng ý.",
+ "share": "Khi bạn chia sẻ kết quả, ảnh và lời nhắn chỉ được gửi tới ứng dụng bạn chọn. Khi bạn gửi email cho chúng tôi, chúng tôi nhận địa chỉ và nội dung thư và chỉ dùng để trả lời bạn.",
+ "perm_net": "<b>Internet và trạng thái mạng:</b> quảng cáo, cấu hình từ xa và thống kê sử dụng. Bạn vẫn chơi được khi không có mạng.",
+ "perm_notif": "<b>Thông báo và chạy sau khi khởi động lại máy:</b> chỉ dùng cho lời nhắc chơi hằng ngày do chính bạn bật. Lời nhắc được tạo ngay trên điện thoại và bạn có thể tắt bất cứ lúc nào.",
+ "keep_device": "Dữ liệu trên điện thoại được giữ đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ ứng dụng.",
+ "age": "{n} dành cho người từ 13 tuổi trở lên và không hướng tới trẻ em dưới 13 tuổi. Nếu luật nơi bạn sống quy định độ tuổi cao hơn để tự đồng ý xử lý dữ liệu, cha mẹ hoặc người giám hộ phải đồng ý thay bạn. Nếu bạn cho rằng trẻ dưới 13 tuổi đã gửi dữ liệu cho chúng tôi, hãy viết tới {m}.",
+ "t_age": "Bạn phải từ đủ 13 tuổi để dùng ứng dụng. Nếu bạn chưa đủ tuổi thành niên theo luật nơi bạn sống, cha mẹ hoặc người giám hộ phải đồng ý với điều khoản này và với mọi giao dịch mua.",
+ "hints_h": "Gợi ý và phần thưởng",
+ "hints": "Gợi ý chỉ là vật phẩm trong trò chơi. Gợi ý không mua được bằng tiền, không đổi thành tiền, không chuyển cho người khác, và sẽ mất nếu bạn xóa dữ liệu ứng dụng mà không có bản sao lưu. Quảng cáo có thưởng chỉ trao thưởng khi bạn đã xem đủ thời lượng. Số lượng có thể thay đổi ở phiên bản mới.",
+ "prem": "Khi được bán trong ứng dụng, Premium là gói mua một lần: bỏ quảng cáo, gợi ý không giới hạn, mọi chủ đề và mọi thử thách hằng ngày đã qua. Bạn vẫn chơi được mà không cần mua.",
+ "t_once": "Bạn chỉ trả tiền một lần. Không có thuê bao và không gia hạn.",
+ "t_end": "Bạn có thể ngừng dùng bất cứ lúc nào bằng cách gỡ ứng dụng.",
+ "t_changes": "Bản mới được đăng trên trang này kèm ngày hiệu lực. Thay đổi không áp dụng hồi tố và không làm giảm quyền lợi bạn đã trả tiền. Nếu không đồng ý, bạn có thể ngừng dùng ứng dụng.",
+ "t_liability": "Chúng tôi cố gắng để ứng dụng ổn định và câu đố chính xác, nhưng ứng dụng có thể gián đoạn hoặc có lỗi, và dữ liệu trò chơi có thể mất khi điện thoại hỏng hoặc khi bạn gỡ ứng dụng mà không có bản sao lưu. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về những mất mát đó. Điều khoản này không hạn chế trách nhiệm của chúng tôi, cũng như quyền của bạn, mà pháp luật không cho phép hạn chế.",
+ "prem_h": "Premium",
+ "menu_ads": "Quyền riêng tư quảng cáo",
+ "menu_restore": "Khôi phục giao dịch"
+}

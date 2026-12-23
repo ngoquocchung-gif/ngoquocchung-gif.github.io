@@ -1,0 +1,16 @@
+Sudmio: Sudoku Bulmaca
+
+Bir sudoku çöz, dokuz nokta o bulmacaya özel bir rozet olsun.
+
+Sudmio’da her rakamın kendi noktası var. Bulmaca bitince dokuz nokta, yalnızca o bulmacanın oluşturabileceği bir rozette birleşir.
+
+NELER VAR
+• İlk adımlardan XY-Wing ve Swordfish’e 6 seviye
+• Her gün yeni bir görev ve aylık madalyalar
+• 5 bölümde 100 seviyelik yolculuk
+• Yalnızca cevabı değil, sonraki adımı açıklayan ipuçları
+• Notlar, geri al, yinele ve ayarlanabilir hata denetimi
+• 32 başarı, 9 tema, açık ve koyu
+• 15 dil, çevrimdışı oynanır, hesap gerekmez
+
+Ücretsiz, reklamlı.

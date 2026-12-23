@@ -1,0 +1,16 @@
+Sudmio: Sudoku Puzzle
+
+Solve a Sudoku and nine dots become a badge that belongs to that puzzle.
+
+Every number in Sudmio has its own dot. Finish a puzzle and the nine dots lock together into a badge that only that puzzle can make.
+
+WHAT YOU GET
+• 6 levels, from first steps to XY-Wing and Swordfish
+• A new daily challenge every day, with monthly medals
+• A 100-level journey in 5 chapters
+• Hints that explain the next step instead of just giving the answer
+• Notes, undo, redo and mistake checking you can adjust
+• 32 achievements, 9 themes, light and dark
+• 15 languages, playable offline, no account
+
+Free to play, with ads.

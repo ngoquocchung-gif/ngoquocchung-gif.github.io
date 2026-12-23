@@ -1,0 +1,22 @@
+{
+ "stored": "La partie en cours, les résultats, temps, séries, succès, indices en réserve, paramètres et l’heure du rappel.",
+ "analytics_data": "Identifiant d’instance de l’application, mode et difficulté, résultat, temps, erreurs et indices utilisés, séries et succès, écrans et offres ouverts, publicités affichées et leur valeur estimée, possession de Premium, langue, modèle de l’appareil, version d’Android et de l’application, pays approximatif, rapports de plantage.",
+ "consent": "Lorsque la loi l’exige (par exemple dans l’Espace économique européen, au Royaume-Uni et en Suisse), l’application affiche un formulaire de consentement avant de demander la moindre publicité. Quand « Confidentialité des publicités » apparaît dans Paramètres, vous pouvez y modifier votre choix. Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android.",
+ "measure": "Vous pouvez désactiver à tout moment les statistiques d’utilisation et les rapports de plantage avec « Partager les données d’utilisation » dans Paramètres. Dans les pays cités ci-dessus, ils restent désactivés tant que vous n’avez pas donné votre accord.",
+ "share": "Si vous partagez un résultat, l’image et le texte ne sont envoyés qu’à l’application que vous choisissez. Si vous nous écrivez, nous recevons votre adresse et votre message et ne les utilisons que pour vous répondre.",
+ "perm_net": "<b>Internet et état du réseau :</b> publicités, configuration à distance et statistiques d’utilisation. Vous pouvez jouer sans connexion.",
+ "perm_notif": "<b>Notifications et exécution après un redémarrage :</b> uniquement pour le rappel quotidien que vous activez vous-même. Les rappels sont créés sur votre téléphone et vous pouvez les désactiver à tout moment.",
+ "keep_device": "Les données du téléphone sont conservées jusqu’à ce que vous effaciez les données de l’application ou la désinstalliez.",
+ "age": "{n} s’adresse aux personnes de 13 ans et plus et ne vise pas les enfants de moins de 13 ans. Si la loi de votre pays fixe un âge plus élevé pour consentir au traitement des données, un parent ou tuteur doit donner son accord. Si vous pensez qu’un enfant de moins de 13 ans nous a transmis des données, écrivez à {m}.",
+ "t_age": "Vous devez avoir au moins 13 ans pour utiliser l’application. Si vous n’êtes pas encore majeur là où vous vivez, un parent ou tuteur doit accepter ces conditions ainsi que tout achat.",
+ "hints_h": "Indices et récompenses",
+ "hints": "Les indices sont de simples éléments de jeu. Ils ne s’achètent pas avec de l’argent, ne s’échangent pas contre de l’argent, ne se transfèrent pas et sont perdus si vous effacez les données de l’application sans sauvegarde. Une publicité avec récompense ne la donne qu’après un visionnage suffisant. Les quantités peuvent changer dans une nouvelle version.",
+ "prem": "Lorsqu’il est proposé dans l’application, Premium est un achat unique qui supprime les publicités et donne des indices illimités, tous les thèmes et tous les défis du jour passés. Vous pouvez jouer sans l’acheter.",
+ "t_once": "Vous payez une seule fois. Il n’y a ni abonnement ni renouvellement.",
+ "t_end": "Vous pouvez cesser d’utiliser l’application à tout moment en la désinstallant.",
+ "t_changes": "Les nouvelles versions sont publiées sur cette page avec leur date d’effet. Les changements ne s’appliquent pas au passé et ne réduisent rien de ce que vous avez payé. En cas de désaccord, vous pouvez cesser d’utiliser l’application.",
+ "t_liability": "Nous faisons en sorte que l’application soit stable et les grilles correctes, mais elle peut être interrompue ou contenir des erreurs, et les données de jeu peuvent être perdues si votre téléphone tombe en panne ou si vous supprimez l’application sans sauvegarde. Dans les limites permises par la loi, nous ne sommes pas responsables de ces pertes. Rien ici ne limite une responsabilité de notre part, ni un droit de votre part, que la loi interdit de limiter.",
+ "prem_h": "Premium",
+ "menu_ads": "Confidentialité des publicités",
+ "menu_restore": "Restaurer l’achat"
+}

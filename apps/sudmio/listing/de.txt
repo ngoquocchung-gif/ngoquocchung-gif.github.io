@@ -1,0 +1,16 @@
+Sudmio: Sudoku-Rätsel
+
+Löse ein Sudoku und neun Punkte werden zu seinem eigenen Abzeichen.
+
+Jede Zahl in Sudmio hat ihren eigenen Punkt. Ist ein Rätsel gelöst, fügen sich die neun Punkte zu einem Abzeichen, das nur dieses Rätsel ergibt.
+
+DAS STECKT DRIN
+• 6 Stufen, vom Einstieg bis XY-Wing und Swordfish
+• Jeden Tag eine neue Aufgabe, mit Monatsmedaillen
+• Eine Reise mit 100 Leveln in 5 Kapiteln
+• Tipps, die den nächsten Schritt erklären statt nur die Lösung zu zeigen
+• Notizen, Rückgängig, Wiederholen und einstellbare Fehlerprüfung
+• 32 Erfolge, 9 Designs, hell und dunkel
+• 15 Sprachen, offline spielbar, ohne Konto
+
+Kostenlos, mit Werbung.

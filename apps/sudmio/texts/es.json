@@ -1,0 +1,22 @@
+{
+ "stored": "La partida en curso, resultados, tiempos, rachas, logros, pistas guardadas, ajustes y hora del recordatorio.",
+ "analytics_data": "ID de instancia de la app, modo y dificultad, resultado, tiempo, errores y pistas usadas, rachas y logros, pantallas y ofertas abiertas, anuncios mostrados y su valor estimado, si tienes Premium, idioma, modelo del dispositivo, versión de Android y de la app, país aproximado e informes de fallos.",
+ "consent": "Donde la ley lo exige (como el Espacio Económico Europeo, el Reino Unido y Suiza), la app muestra un formulario de consentimiento antes de solicitar cualquier anuncio. Cuando aparezca \"Privacidad de los anuncios\" en Ajustes, puedes cambiar tu elección allí. También puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.",
+ "measure": "Puedes desactivar las estadísticas de uso y los informes de fallos en cualquier momento con \"Compartir datos de uso\" en Ajustes. En los lugares indicados arriba permanecen desactivados hasta que des tu consentimiento.",
+ "share": "Si compartes un resultado, la imagen y el texto van solo a la app que elijas. Si nos escribes, recibimos tu dirección y tu mensaje y los usamos solo para responderte.",
+ "perm_net": "<b>Internet y estado de la red:</b> anuncios, configuración remota y estadísticas de uso. Puedes jugar sin conexión.",
+ "perm_notif": "<b>Notificaciones y ejecución tras reiniciar:</b> solo para el recordatorio diario que tú actives. Los recordatorios se crean en tu teléfono y puedes desactivarlos cuando quieras.",
+ "keep_device": "Los datos del teléfono se conservan hasta que borres los datos de la app o la desinstales.",
+ "age": "{n} es para personas de 13 años o más y no está dirigida a menores de 13. Si la ley de tu país fija una edad mayor para consentir el tratamiento de datos, tu madre, padre o tutor debe dar el consentimiento. Si crees que un menor de 13 años nos ha enviado datos, escribe a {m}.",
+ "t_age": "Debes tener al menos 13 años para usar la app. Si aún no eres mayor de edad donde vives, tu madre, padre o tutor debe aceptar estas condiciones y cualquier compra.",
+ "hints_h": "Pistas y recompensas",
+ "hints": "Las pistas son solo elementos del juego. No se compran con dinero, no se cambian por dinero ni se transfieren, y se pierden si borras los datos de la app sin copia de seguridad. Un anuncio con recompensa la entrega solo cuando has visto lo suficiente. Las cantidades pueden cambiar en una versión nueva.",
+ "prem": "Cuando se ofrece en la app, Premium es una compra única que quita los anuncios y da pistas ilimitadas, todos los temas y todos los desafíos diarios pasados. Puedes jugar sin comprarlo.",
+ "t_once": "Pagas una sola vez. No hay suscripción ni renovación.",
+ "t_end": "Puedes dejar de usar la app cuando quieras desinstalándola.",
+ "t_changes": "Las versiones nuevas se publican en esta página con su fecha de entrada en vigor. Los cambios no se aplican al pasado ni reducen nada que hayas pagado. Si no estás de acuerdo, puedes dejar de usar la app.",
+ "t_liability": "Trabajamos para que la app sea estable y los sudokus correctos, pero puede interrumpirse o contener errores, y los datos del juego pueden perderse si tu teléfono falla o si borras la app sin copia de seguridad. En la medida en que la ley lo permita, no somos responsables de esas pérdidas. Nada de lo anterior limita responsabilidades nuestras ni derechos tuyos que la ley no permita limitar.",
+ "prem_h": "Premium",
+ "menu_ads": "Privacidad de los anuncios",
+ "menu_restore": "Restaurar compra"
+}

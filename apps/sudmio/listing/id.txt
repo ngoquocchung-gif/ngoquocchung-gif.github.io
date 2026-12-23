@@ -1,0 +1,16 @@
+Sudmio: Teka-teki Sudoku
+
+Selesaikan sudoku dan sembilan titik menjadi lencana khusus teka-teki itu.
+
+Setiap angka di Sudmio punya titiknya sendiri. Saat teka-teki selesai, sembilan titik menyatu menjadi lencana yang hanya bisa dibuat oleh teka-teki itu.
+
+YANG KAMU DAPATKAN
+• 6 tingkat, dari langkah pertama hingga XY-Wing dan Swordfish
+• Tantangan baru setiap hari, dengan medali bulanan
+• Perjalanan 100 level dalam 5 bab
+• Petunjuk yang menjelaskan langkah berikutnya, bukan hanya jawaban
+• Catatan, urungkan, ulangi, dan pemeriksaan kesalahan yang bisa diatur
+• 32 pencapaian, 9 tema, terang dan gelap
+• 15 bahasa, bisa dimainkan offline, tanpa akun
+
+Gratis, dengan iklan.

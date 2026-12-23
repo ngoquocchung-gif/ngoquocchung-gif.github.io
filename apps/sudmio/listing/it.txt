@@ -1,0 +1,16 @@
+Sudmio: Sudoku
+
+Risolvi un sudoku e nove punti formano un distintivo tutto suo.
+
+Ogni numero di Sudmio ha il proprio punto. Finito un sudoku, i nove punti si incastrano in un distintivo che solo quel sudoku può creare.
+
+COSA TROVI
+• 6 livelli, dai primi passi a XY-Wing e Swordfish
+• Una nuova sfida ogni giorno, con medaglie mensili
+• Un viaggio di 100 livelli in 5 capitoli
+• Aiuti che spiegano il passo successivo, non solo la risposta
+• Note, annulla, ripeti e controllo degli errori regolabile
+• 32 obiettivi, 9 temi, chiaro e scuro
+• 15 lingue, giocabile offline, senza account
+
+Gratis, con annunci.

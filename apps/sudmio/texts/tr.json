@@ -1,0 +1,22 @@
+{
+ "stored": "Devam eden oyun, sonuçlar, süreler, seriler, başarılar, birikmiş ipuçları, ayarlar ve hatırlatma saati.",
+ "analytics_data": "Uygulama örneği kimliği, oyun modu ve zorluk, sonuç, süre, hata ve kullanılan ipucu sayısı, seriler ve başarılar, açılan ekranlar ve teklifler, gösterilen reklamlar ve tahmini değerleri, Premium sahipliği, dil, cihaz modeli, Android ve uygulama sürümü, yaklaşık ülke, çökme raporları.",
+ "consent": "Yasanın gerektirdiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre gibi) uygulama, herhangi bir reklam istemeden önce bir onay formu gösterir. Ayarlar içinde \"Reklam gizliliği\" göründüğünde seçimini oradan değiştirebilirsin. Reklam kimliğini Android ayarlarından da sıfırlayabilir veya silebilirsin.",
+ "measure": "Kullanım istatistiklerini ve çökme raporlarını Ayarlar içindeki \"Kullanım verilerini paylaş\" ile istediğin zaman kapatabilirsin. Yukarıda belirtilen yerlerde, sen onay verene kadar kapalı kalırlar.",
+ "share": "Bir sonucu paylaşırsan görsel ve metin yalnızca seçtiğin uygulamaya gider. Bize e-posta gönderirsen adresini ve mesajını alırız ve yalnızca yanıt vermek için kullanırız.",
+ "perm_net": "<b>İnternet ve ağ durumu:</b> reklamlar, uzaktan yapılandırma ve kullanım istatistikleri. Bağlantı olmadan da oynayabilirsin.",
+ "perm_notif": "<b>Bildirimler ve yeniden başlatma sonrası çalışma:</b> yalnızca senin açtığın günlük hatırlatıcı için. Hatırlatıcılar telefonunda oluşturulur ve istediğin zaman kapatılabilir.",
+ "keep_device": "Telefonundaki veriler, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar tutulur.",
+ "age": "{n} 13 yaş ve üzeri kişiler içindir ve 13 yaşından küçük çocuklara yönelik değildir. Yaşadığın yerin yasası veri işlenmesine onay için daha yüksek bir yaş belirliyorsa bir ebeveyn veya vasi onay vermelidir. 13 yaşından küçük bir çocuğun bize veri gönderdiğini düşünüyorsan {m} adresine yaz.",
+ "t_age": "Uygulamayı kullanmak için en az 13 yaşında olmalısın. Yaşadığın yerde henüz reşit değilsen bir ebeveyn veya vasi bu koşulları ve her satın almayı kabul etmelidir.",
+ "hints_h": "İpuçları ve ödüller",
+ "hints": "İpuçları yalnızca oyun öğesidir. Parayla satın alınamaz, paraya çevrilemez, başkasına aktarılamaz ve yedek olmadan uygulama verilerini silersen kaybolur. Ödüllü reklam, ödülü ancak yeterince izlediğinde verir. Miktarlar yeni sürümde değişebilir.",
+ "prem": "Uygulamada sunulduğunda Premium, reklamları kaldıran ve sınırsız ipucu, tüm temalar ile geçmiş tüm günlük görevleri veren tek seferlik bir satın almadır. Satın almadan da oynayabilirsin.",
+ "t_once": "Yalnızca bir kez ödersin. Abonelik ve yenileme yoktur.",
+ "t_end": "Uygulamayı kaldırarak kullanmayı istediğin zaman bırakabilirsin.",
+ "t_changes": "Yeni sürümler yürürlük tarihiyle bu sayfada yayımlanır. Değişiklikler geçmişe uygulanmaz ve ödediğin hiçbir şeyi azaltmaz. Kabul etmiyorsan uygulamayı kullanmayı bırakabilirsin.",
+ "t_liability": "Uygulamanın kararlı, bulmacaların doğru olması için çalışıyoruz; yine de kesinti veya hata olabilir ve telefonun bozulursa ya da uygulamayı yedeksiz silersen oyun verileri kaybolabilir. Yasanın izin verdiği ölçüde bu kayıplardan sorumlu değiliz. Buradaki hiçbir şey, yasanın sınırlandırılmasına izin vermediği bir sorumluluğumuzu veya hakkını sınırlamaz.",
+ "prem_h": "Premium",
+ "menu_ads": "Reklam gizliliği",
+ "menu_restore": "Satın alımı geri yükle"
+}

@@ -1,0 +1,22 @@
+{
+ "stored": "The game in progress, results, times, streaks, achievements, hint balance, settings and reminder time.",
+ "analytics_data": "App instance ID, game mode and difficulty, result, time, mistakes and hints used, streaks and achievements, screens and offers opened, ads shown and their estimated value, whether you own Premium, language, device model, Android and app version, approximate country, crash reports.",
+ "consent": "Where the law requires it (such as the European Economic Area, the United Kingdom and Switzerland), the app shows a consent form before it requests any ad. When \"Ad privacy choices\" appears in Settings, you can change your choice there. You can also reset or delete your advertising ID in Android settings.",
+ "measure": "You can turn off usage statistics and crash reports at any time with \"Share usage data\" in Settings. In the places above, they stay off until you agree.",
+ "share": "If you share a result, the image and text go only to the app you choose. If you email us, we receive your address and message and use them only to answer you.",
+ "perm_net": "<b>Internet and network state:</b> ads, remote settings and usage statistics. You can play without a connection.",
+ "perm_notif": "<b>Notifications and running after a restart:</b> only for the daily reminder that you turn on yourself. Reminders are created on your phone, and you can turn them off at any time.",
+ "keep_device": "Data on your phone is kept until you clear the app's data or uninstall the app.",
+ "age": "{n} is for people aged 13 and over and is not directed at children under 13. If the law where you live sets a higher age for agreeing to data processing, a parent or guardian must agree for you. If you believe a child under 13 has sent us data, write to {m}.",
+ "t_age": "You must be at least 13 to use the app. If you are not yet an adult where you live, a parent or guardian must agree to these terms and to any purchase.",
+ "hints_h": "Hints and rewards",
+ "hints": "Hints are game items only. They cannot be bought with money, exchanged for money or transferred, and they are lost if you delete the app's data without a backup. A rewarded ad gives its reward only once you have watched enough of it. Amounts may change in a new version.",
+ "prem": "When it is offered in the app, Premium is a one-time purchase that removes ads and gives unlimited hints, every theme and all past daily challenges. You can play without it.",
+ "t_once": "You pay once. There is no subscription and no renewal.",
+ "t_end": "You can stop using the app at any time by uninstalling it.",
+ "t_changes": "New versions are posted on this page with their effective date. Changes do not apply to the past and do not reduce anything you have paid for. If you do not agree, you can stop using the app.",
+ "t_liability": "We work to keep the app stable and the puzzles correct, but it may be interrupted or contain errors, and game data may be lost if your phone fails or you delete the app without a backup. To the extent the law allows, we are not responsible for such losses. Nothing here limits any responsibility of ours, or any right of yours, that the law does not allow to be limited.",
+ "prem_h": "Premium",
+ "menu_ads": "Ad privacy choices",
+ "menu_restore": "Restore purchase"
+}

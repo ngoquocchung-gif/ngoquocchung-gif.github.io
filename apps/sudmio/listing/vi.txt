@@ -1,0 +1,16 @@
+Sudmio: Câu đố Sudoku
+
+Giải xong một đề, chín chấm khớp thành huy hiệu của riêng đề đó.
+
+Mỗi con số trong Sudmio có một chấm riêng. Giải xong một đề, chín chấm khớp lại thành một huy hiệu mà chỉ đề đó mới tạo ra được.
+
+BẠN CÓ GÌ
+• 6 mức độ, từ làm quen đến XY-Wing và Swordfish
+• Mỗi ngày một thử thách mới, có huy chương tháng
+• Hành trình 100 màn trong 5 chương
+• Gợi ý giải thích bước tiếp theo thay vì chỉ cho đáp án
+• Ghi chú, hoàn tác, làm lại và cách kiểm tra lỗi tùy chỉnh được
+• 32 thành tích, 9 chủ đề, sáng và tối
+• 15 ngôn ngữ, chơi được khi không có mạng, không cần tài khoản
+
+Miễn phí, có quảng cáo.

@@ -1,0 +1,22 @@
+{
+ "stored": "La partita in corso, risultati, tempi, serie, obiettivi, aiuti da parte, impostazioni e ora del promemoria.",
+ "analytics_data": "ID dell’istanza dell’app, modalità e difficoltà, risultato, tempo, errori e aiuti usati, serie e obiettivi, schermate e offerte aperte, annunci mostrati e loro valore stimato, possesso di Premium, lingua, modello del dispositivo, versione di Android e dell’app, paese approssimativo, segnalazioni di arresto anomalo.",
+ "consent": "Dove la legge lo richiede (ad esempio nello Spazio economico europeo, nel Regno Unito e in Svizzera), l’app mostra un modulo di consenso prima di richiedere qualsiasi annuncio. Quando \"Privacy degli annunci\" compare in Impostazioni, puoi cambiare lì la tua scelta. Puoi anche reimpostare o eliminare l’ID pubblicità nelle impostazioni di Android.",
+ "measure": "Puoi disattivare in qualsiasi momento le statistiche d’uso e le segnalazioni di arresto anomalo con \"Condividi i dati di utilizzo\" in Impostazioni. Nei luoghi indicati sopra restano disattivate finché non dai il consenso.",
+ "share": "Se condividi un risultato, immagine e testo vanno solo all’app che scegli. Se ci scrivi, riceviamo il tuo indirizzo e il messaggio e li usiamo solo per risponderti.",
+ "perm_net": "<b>Internet e stato della rete:</b> annunci, configurazione remota e statistiche d’uso. Puoi giocare senza connessione.",
+ "perm_notif": "<b>Notifiche ed esecuzione dopo il riavvio:</b> solo per il promemoria giornaliero che attivi tu. I promemoria sono creati sul telefono e puoi disattivarli quando vuoi.",
+ "keep_device": "I dati sul telefono restano finché non cancelli i dati dell’app o la disinstalli.",
+ "age": "{n} è per persone dai 13 anni in su e non è rivolta ai minori di 13 anni. Se la legge del luogo in cui vivi prevede un’età maggiore per acconsentire al trattamento dei dati, deve acconsentire un genitore o tutore. Se ritieni che un minore di 13 anni ci abbia inviato dati, scrivi a {m}.",
+ "t_age": "Devi avere almeno 13 anni per usare l’app. Se non sei ancora maggiorenne dove vivi, un genitore o tutore deve accettare questi termini e ogni acquisto.",
+ "hints_h": "Aiuti e ricompense",
+ "hints": "Gli aiuti sono solo elementi di gioco. Non si comprano con denaro, non si convertono in denaro, non si trasferiscono e si perdono se cancelli i dati dell’app senza backup. Un annuncio con premio lo assegna solo dopo che ne hai visto abbastanza. Le quantità possono cambiare in una nuova versione.",
+ "prem": "Quando è offerto nell’app, Premium è un acquisto unico che rimuove gli annunci e dà aiuti illimitati, tutti i temi e tutte le sfide del giorno passate. Puoi giocare senza acquistarlo.",
+ "t_once": "Paghi una sola volta. Non c’è abbonamento né rinnovo.",
+ "t_end": "Puoi smettere di usare l’app in qualsiasi momento disinstallandola.",
+ "t_changes": "Le nuove versioni sono pubblicate in questa pagina con la data di decorrenza. Le modifiche non valgono per il passato e non riducono ciò che hai pagato. Se non sei d’accordo, puoi smettere di usare l’app.",
+ "t_liability": "Lavoriamo perché l’app sia stabile e i sudoku corretti, ma può interrompersi o contenere errori, e i dati di gioco possono andare persi se il telefono si guasta o se elimini l’app senza backup. Nei limiti consentiti dalla legge, non siamo responsabili di queste perdite. Nulla qui limita una nostra responsabilità o un tuo diritto che la legge non consente di limitare.",
+ "prem_h": "Premium",
+ "menu_ads": "Privacy degli annunci",
+ "menu_restore": "Ripristina acquisto"
+}

@@ -1,0 +1,22 @@
+{
+ "stored": "Permainan yang sedang berjalan, hasil, waktu, rentetan, pencapaian, petunjuk tersimpan, pengaturan, dan waktu pengingat.",
+ "analytics_data": "ID instance aplikasi, mode dan tingkat kesulitan, hasil, waktu, kesalahan dan petunjuk yang dipakai, rentetan dan pencapaian, layar dan tawaran yang dibuka, iklan yang ditampilkan dan perkiraan nilainya, status Premium, bahasa, model perangkat, versi Android dan aplikasi, perkiraan negara, laporan kerusakan.",
+ "consent": "Di tempat yang diwajibkan hukum (seperti Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss), aplikasi menampilkan formulir persetujuan sebelum meminta iklan apa pun. Saat \"Privasi iklan\" muncul di Pengaturan, kamu bisa mengubah pilihan di sana. Kamu juga bisa menyetel ulang atau menghapus ID iklan di pengaturan Android.",
+ "measure": "Kamu bisa mematikan statistik penggunaan dan laporan kerusakan kapan saja lewat \"Bagikan data penggunaan\" di Pengaturan. Di tempat yang disebut di atas, keduanya tetap mati sampai kamu setuju.",
+ "share": "Jika kamu membagikan hasil, gambar dan teks hanya dikirim ke aplikasi yang kamu pilih. Jika kamu mengirim email, kami menerima alamat dan pesanmu dan hanya memakainya untuk membalas.",
+ "perm_net": "<b>Internet dan status jaringan:</b> iklan, konfigurasi jarak jauh, dan statistik penggunaan. Kamu bisa bermain tanpa koneksi.",
+ "perm_notif": "<b>Notifikasi dan berjalan setelah ponsel dimulai ulang:</b> hanya untuk pengingat harian yang kamu nyalakan sendiri. Pengingat dibuat di ponselmu dan bisa dimatikan kapan saja.",
+ "keep_device": "Data di ponsel disimpan sampai kamu menghapus data aplikasi atau mencopot aplikasi.",
+ "age": "{n} untuk orang berusia 13 tahun ke atas dan tidak ditujukan bagi anak di bawah 13 tahun. Jika hukum di tempatmu menetapkan usia lebih tinggi untuk menyetujui pemrosesan data, orang tua atau wali harus menyetujuinya. Jika kamu menduga anak di bawah 13 tahun telah mengirim data kepada kami, tulis ke {m}.",
+ "t_age": "Kamu harus berusia minimal 13 tahun untuk memakai aplikasi. Jika belum dewasa menurut hukum di tempatmu, orang tua atau wali harus menyetujui ketentuan ini dan setiap pembelian.",
+ "hints_h": "Petunjuk dan hadiah",
+ "hints": "Petunjuk hanyalah item permainan. Petunjuk tidak bisa dibeli dengan uang, ditukar dengan uang, atau dipindahkan, dan akan hilang jika kamu menghapus data aplikasi tanpa cadangan. Iklan berhadiah memberi hadiah hanya setelah kamu menonton cukup lama. Jumlahnya dapat berubah di versi baru.",
+ "prem": "Saat ditawarkan di aplikasi, Premium adalah pembelian sekali bayar yang menghapus iklan dan memberi petunjuk tanpa batas, semua tema, dan semua tantangan harian yang lalu. Kamu bisa bermain tanpa membelinya.",
+ "t_once": "Kamu membayar satu kali. Tidak ada langganan dan tidak ada perpanjangan.",
+ "t_end": "Kamu bisa berhenti memakai aplikasi kapan saja dengan mencopotnya.",
+ "t_changes": "Versi baru dimuat di halaman ini beserta tanggal berlakunya. Perubahan tidak berlaku surut dan tidak mengurangi apa yang sudah kamu bayar. Jika tidak setuju, kamu bisa berhenti memakai aplikasi.",
+ "t_liability": "Kami berusaha agar aplikasi stabil dan teka-teki benar, tetapi aplikasi bisa terganggu atau mengandung kesalahan, dan data permainan bisa hilang jika ponsel rusak atau aplikasi dihapus tanpa cadangan. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan tersebut. Ketentuan ini tidak membatasi tanggung jawab kami, maupun hakmu, yang menurut hukum tidak boleh dibatasi.",
+ "prem_h": "Premium",
+ "menu_ads": "Privasi iklan",
+ "menu_restore": "Pulihkan pembelian"
+}

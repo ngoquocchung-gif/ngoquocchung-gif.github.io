@@ -1,0 +1,16 @@
+Sudmio : Sudoku
+
+Résolvez une grille et neuf points forment un badge unique.
+
+Chaque chiffre de Sudmio a son propre point. Une fois la grille terminée, les neuf points s’assemblent en un badge que seule cette grille peut créer.
+
+AU PROGRAMME
+• 6 niveaux, des premiers pas à XY-Wing et Swordfish
+• Un nouveau défi chaque jour, avec des médailles mensuelles
+• Un parcours de 100 niveaux en 5 chapitres
+• Des indices qui expliquent l’étape suivante au lieu de donner la réponse
+• Notes, annuler, rétablir et contrôle des erreurs réglable
+• 32 succès, 9 thèmes, clair et sombre
+• 15 langues, jouable hors connexion, sans compte
+
+Gratuit, avec publicités.

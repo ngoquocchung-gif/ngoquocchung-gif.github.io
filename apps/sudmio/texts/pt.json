@@ -1,0 +1,22 @@
+{
+ "stored": "O jogo em andamento, resultados, tempos, sequências, conquistas, dicas guardadas, configurações e horário do lembrete.",
+ "analytics_data": "ID da instância do app, modo e dificuldade, resultado, tempo, erros e dicas usadas, sequências e conquistas, telas e ofertas abertas, anúncios exibidos e seu valor estimado, se você tem o Premium, idioma, modelo do aparelho, versão do Android e do app, país aproximado e relatórios de falhas.",
+ "consent": "Onde a lei exige (como no Espaço Econômico Europeu, no Reino Unido e na Suíça), o app mostra um formulário de consentimento antes de solicitar qualquer anúncio. Quando \"Privacidade dos anúncios\" aparecer em Configurações, você pode mudar sua escolha ali. Você também pode redefinir ou excluir seu ID de publicidade nas configurações do Android.",
+ "measure": "Você pode desativar as estatísticas de uso e os relatórios de falhas a qualquer momento em \"Compartilhar dados de uso\", em Configurações. Nos lugares citados acima, eles ficam desativados até você concordar.",
+ "share": "Se você compartilhar um resultado, a imagem e o texto vão apenas para o app que você escolher. Se você nos enviar um e-mail, recebemos seu endereço e sua mensagem e os usamos apenas para responder.",
+ "perm_net": "<b>Internet e estado da rede:</b> anúncios, configuração remota e estatísticas de uso. Você pode jogar sem conexão.",
+ "perm_notif": "<b>Notificações e execução após reiniciar:</b> apenas para o lembrete diário que você mesmo ativar. Os lembretes são criados no seu celular e podem ser desativados a qualquer momento.",
+ "keep_device": "Os dados no celular são mantidos até você limpar os dados do app ou desinstalá-lo.",
+ "age": "{n} é para pessoas com 13 anos ou mais e não se destina a menores de 13. Se a lei de onde você mora definir idade maior para consentir com o tratamento de dados, seu pai, mãe ou responsável deve consentir. Se você acredita que uma criança menor de 13 anos nos enviou dados, escreva para {m}.",
+ "t_age": "Você precisa ter pelo menos 13 anos para usar o app. Se ainda não é maior de idade onde mora, seu pai, mãe ou responsável deve concordar com estes termos e com qualquer compra.",
+ "hints_h": "Dicas e recompensas",
+ "hints": "As dicas são apenas itens do jogo. Não podem ser compradas com dinheiro, trocadas por dinheiro nem transferidas, e são perdidas se você apagar os dados do app sem backup. Um anúncio premiado só dá a recompensa depois que você assiste ao tempo necessário. As quantidades podem mudar em uma nova versão.",
+ "prem": "Quando oferecido no app, o Premium é uma compra única que remove os anúncios e dá dicas ilimitadas, todos os temas e todos os desafios diários passados. Você pode jogar sem comprar.",
+ "t_once": "Você paga uma única vez. Não há assinatura nem renovação.",
+ "t_end": "Você pode parar de usar o app a qualquer momento, desinstalando-o.",
+ "t_changes": "Novas versões são publicadas nesta página com a data de vigência. As mudanças não valem para o passado e não reduzem nada que você já pagou. Se não concordar, você pode parar de usar o app.",
+ "t_liability": "Trabalhamos para manter o app estável e os sudokus corretos, mas ele pode ser interrompido ou conter erros, e os dados do jogo podem ser perdidos se o celular falhar ou se você excluir o app sem backup. Na medida permitida pela lei, não somos responsáveis por essas perdas. Nada aqui limita responsabilidades nossas ou direitos seus que a lei não permita limitar.",
+ "prem_h": "Premium",
+ "menu_ads": "Privacidade dos anúncios",
+ "menu_restore": "Restaurar compra"
+}
