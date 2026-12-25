@@ -2,9 +2,9 @@
  "stored": "Màn đã qua, sao, kỷ lục, vàng, nâng cấp, vật phẩm, quà hằng ngày, số liệu thống kê trong máy và cài đặt.",
  "nobackup": "Trò chơi không sao lưu dữ liệu lên đám mây. Gỡ trò chơi hoặc xóa dữ liệu là mất tiến trình.",
  "consent": "Tại những nơi luật yêu cầu (như Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ), trò chơi hiện biểu mẫu xin đồng ý trước khi yêu cầu bất kỳ quảng cáo nào. Khi mục \"Tùy chọn quyền riêng tư\" xuất hiện trong Cài đặt, bạn có thể đổi lựa chọn ở đó. Bạn cũng có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt của Android.",
- "perm_net": "<b>Internet và trạng thái mạng:</b> chỉ dùng cho quảng cáo. Bạn vẫn chơi được khi không có mạng.",
+ "perm_net": "<b>Internet và trạng thái mạng:</b> dùng cho quảng cáo, mua hàng và thống kê. Bạn vẫn chơi được khi không có mạng.",
  "gold_h": "Vàng và phần thưởng",
- "gold": "Vàng và vật phẩm chỉ dùng trong trò chơi. Chúng không mua được bằng tiền, không đổi thành tiền, không chuyển cho người khác, và sẽ mất nếu bạn xóa dữ liệu hoặc gỡ trò chơi. Quảng cáo có thưởng chỉ trao thưởng khi bạn đã xem đủ thời lượng. Số lượng có thể thay đổi ở phiên bản mới.",
+ "gold": "Vàng và vật phẩm chỉ dùng trong trò chơi. Chúng không đổi thành tiền, không chuyển cho người khác, và sẽ mất nếu bạn xóa dữ liệu hoặc gỡ trò chơi. Quảng cáo có thưởng chỉ trao thưởng khi bạn đã xem đủ thời lượng. Số lượng có thể thay đổi ở phiên bản mới.",
  "t_age": "Bạn phải từ đủ 13 tuổi để dùng trò chơi. Nếu bạn chưa đủ tuổi thành niên theo luật nơi bạn sống, cha mẹ hoặc người giám hộ phải đồng ý với điều khoản này.",
  "t_changes": "Bản mới được đăng trên trang này kèm ngày hiệu lực. Thay đổi không áp dụng hồi tố. Nếu không đồng ý, bạn có thể ngừng dùng trò chơi.",
  "t_liability": "Chúng tôi cố gắng để trò chơi ổn định, nhưng trò chơi có thể gián đoạn hoặc có lỗi, và dữ liệu có thể mất khi điện thoại hỏng hoặc khi bạn gỡ trò chơi. Trong phạm vi pháp luật cho phép, chúng tôi không chịu trách nhiệm về những mất mát đó. Điều khoản này không hạn chế trách nhiệm của chúng tôi, cũng như quyền của bạn, mà pháp luật không cho phép hạn chế.",
@@ -12,6 +12,14 @@
  "age": "{n} dành cho người từ 13 tuổi trở lên và không hướng tới trẻ em dưới 13 tuổi. Nếu luật nơi bạn sống quy định độ tuổi cao hơn để tự đồng ý xử lý dữ liệu, cha mẹ hoặc người giám hộ phải đồng ý thay bạn. Nếu bạn cho rằng trẻ dưới 13 tuổi đã gửi dữ liệu cho chúng tôi, hãy viết tới {m}.",
  "t_end": "Bạn có thể ngừng dùng bất cứ lúc nào bằng cách gỡ ứng dụng.",
  "menu_ads": "Tùy chọn quyền riêng tư",
- "sum_te": "{n} không có tài khoản và nhà phát triển không có máy chủ lưu dữ liệu của bạn. Tiến trình chỉ nằm trên điện thoại của bạn. Trò chơi có quảng cáo Google AdMob.",
- "free_te": "Trò chơi miễn phí và có quảng cáo Google AdMob. Quảng cáo có thưởng là tùy chọn; bạn vẫn chơi được mọi màn mà không cần xem."
+ "sum_te": "{n} không có tài khoản và nhà phát triển không có máy chủ lưu dữ liệu của bạn. Tiến trình chỉ nằm trên điện thoại của bạn. Trò chơi có quảng cáo Google AdMob, có mục mua hàng tùy chọn và dùng thống kê lượt chơi mà bạn tắt được.",
+ "free_te": "Trò chơi miễn phí và có quảng cáo Google AdMob. Quảng cáo có thưởng là tùy chọn; bạn vẫn chơi được mọi màn mà không cần xem.",
+ "ga_data": "Mã ngẫu nhiên do trò chơi tạo, dòng máy, phiên bản Android, quốc gia gần đúng (từ địa chỉ IP), lượt chơi, kết quả màn, vàng, quảng cáo đã xem và giao dịch mua.",
+ "ga_use": "Biết người chơi dừng ở đâu và cải thiện trò chơi.",
+ "ga_choice": "Từ phiên bản 2.4, thống kê không chứa tên, email hay mã nhận dạng quảng cáo. Bạn có thể tắt bất cứ lúc nào bằng mục \"Chia sẻ thống kê lượt chơi\" trong Cài đặt; khi tắt, mã ngẫu nhiên và dữ liệu chưa gửi bị xóa khỏi điện thoại. Tại những nơi nêu trên, thống kê tắt cho tới khi bạn bật.",
+ "play_data": "Thông tin giao dịch khi bạn mua hàng. Google Play xử lý thanh toán, nhà phát triển không thấy thông tin thẻ của bạn.",
+ "play_use": "Mua vật phẩm và khôi phục giao dịch đã mua.",
+ "buy_h": "Mua hàng",
+ "buy": "Khi được bán trong trò chơi, bạn có thể dùng tiền thật để mua vàng, gói khởi đầu hoặc gỡ quảng cáo. Mỗi món trả tiền một lần, không có thuê bao. Bạn chơi được mọi màn mà không cần mua.",
+ "buy_keep": "Quyền gỡ quảng cáo trở lại khi bạn cài lại trò chơi bằng cùng tài khoản Google. Vàng và vật phẩm chỉ lưu trên điện thoại và có thể mất cùng dữ liệu trò chơi."
 }

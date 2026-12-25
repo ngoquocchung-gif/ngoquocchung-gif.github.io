@@ -7,7 +7,16 @@
  "store": "https://play.google.com/store/apps/details?id=com.kythuatso.towerempire",
  "updated": "2026-12-25",
  "effective": "2026-12-25",
- "services": {},
+ "services": {
+  "ga": {
+   "name": "GameAnalytics",
+   "link": "https://www.gameanalytics.com/trust/privacy-notice"
+  },
+  "play": {
+   "name": "Google Play Billing",
+   "link": "https://policies.google.com/privacy"
+  }
+ },
  "privacy": [
   {
    "summary": "@sum_te"
@@ -23,10 +32,13 @@
   {
    "h": "h_sent",
    "table": [
-    "admob"
+    "admob",
+    "ga",
+    "play"
    ],
    "text": [
     "@consent",
+    "@ga_choice",
     "abroad"
    ]
   },
@@ -85,6 +97,15 @@
    "h": "t_h_free",
    "text": [
     "@free_te"
+   ]
+  },
+  {
+   "h": "@buy_h",
+   "list": [
+    "@buy",
+    "@buy_keep",
+    "t_price",
+    "t_refund_once"
    ]
   },
   {
