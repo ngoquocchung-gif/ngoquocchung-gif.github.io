@@ -1,0 +1,17 @@
+{
+ "stored": "Tamamlanan bölümler, yıldızlar, rekorlar, altın, geliştirmeler, eşyalar, günlük ödüller, cihazdaki istatistikler ve ayarlar.",
+ "nobackup": "Oyun verileri buluta yedeklemez. Oyunu kaldırırsan veya verilerini temizlersen ilerlemen silinir.",
+ "perm_net": "<b>İnternet ve ağ durumu:</b> yalnızca reklamlar için. Bağlantı olmadan da oynayabilirsin.",
+ "gold_h": "Altın ve ödüller",
+ "gold": "Altın ve eşyalar yalnızca oyunda vardır. Parayla satın alınamaz, paraya çevrilemez, başkasına aktarılamaz; oyun verilerini temizlersen veya oyunu kaldırırsan kaybolur. Ödüllü reklam, ödülü ancak yeterince izlediğinde verir. Miktarlar yeni bir sürümde değişebilir.",
+ "t_age": "Oyunu kullanmak için en az 13 yaşında olmalısın. Yaşadığın yerde henüz reşit değilsen bir ebeveyn veya vasi bu koşulları kabul etmelidir.",
+ "t_changes": "Yeni sürümler yürürlük tarihiyle bu sayfada yayımlanır. Değişiklikler geçmişe uygulanmaz. Kabul etmiyorsan oyunu kullanmayı bırakabilirsin.",
+ "t_liability": "Oyunun kararlı olması için çalışıyoruz; yine de kesinti veya hata olabilir ve telefonun bozulursa ya da oyunu kaldırırsan veriler kaybolabilir. Yasanın izin verdiği ölçüde bu kayıplardan sorumlu değiliz. Buradaki hiçbir şey, yasanın sınırlandırılmasına izin vermediği bir sorumluluğumuzu veya hakkını sınırlamaz.",
+ "sum_te": "{n} oyununda hesap yoktur ve geliştiricinin verilerini saklayan bir sunucusu yoktur. İlerlemen yalnızca telefonunda kalır. Oyun Google AdMob reklamları gösterir.",
+ "free_te": "Oyun ücretsizdir ve Google AdMob reklamları gösterir. Ödüllü reklamlar isteğe bağlıdır; bütün bölümleri onları izlemeden oynayabilirsin.",
+ "menu_ads": "Gizlilik seçenekleri",
+ "keep_device": "Telefonundaki veriler, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar tutulur.",
+ "t_end": "Uygulamayı kaldırarak kullanmayı istediğin zaman bırakabilirsin.",
+ "age": "{n} 13 yaş ve üzeri kişiler içindir ve 13 yaşından küçük çocuklara yönelik değildir. Yaşadığın yerin yasası veri işlenmesine onay için daha yüksek bir yaş belirliyorsa bir ebeveyn veya vasi onay vermelidir. 13 yaşından küçük bir çocuğun bize veri gönderdiğini düşünüyorsan {m} adresine yaz.",
+ "consent": "Yasanın gerektirdiği yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre gibi) uygulama, herhangi bir reklam istemeden önce bir onay formu gösterir. Ayarlar içinde \"{a}\" göründüğünde seçimini oradan değiştirebilirsin. Reklam kimliğini Android ayarlarından da sıfırlayabilir veya silebilirsin."
+}

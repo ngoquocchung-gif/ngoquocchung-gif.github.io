@@ -1,0 +1,17 @@
+{
+ "stored": "Abgeschlossene Level, Sterne, Rekorde, Gold, Verbesserungen, Gegenstände, tägliche Belohnungen, Statistiken auf dem Gerät und Einstellungen.",
+ "nobackup": "Das Spiel sichert keine Daten in der Cloud. Wenn du es deinstallierst oder seine Daten löschst, geht dein Fortschritt verloren.",
+ "perm_net": "<b>Internet und Netzwerkstatus:</b> nur für Werbung. Du kannst ohne Verbindung spielen.",
+ "gold_h": "Gold und Belohnungen",
+ "gold": "Gold und Gegenstände gibt es nur im Spiel. Sie lassen sich nicht mit Geld kaufen, nicht gegen Geld tauschen und nicht übertragen, und sie gehen verloren, wenn du die Spieldaten löschst oder das Spiel deinstallierst. Werbung mit Belohnung gibt diese erst, wenn du lange genug zugesehen hast. Die Mengen können sich in einer neuen Version ändern.",
+ "t_age": "Du musst mindestens 13 Jahre alt sein, um das Spiel zu nutzen. Bist du an deinem Wohnort noch nicht volljährig, muss ein Elternteil oder Vormund diesen Bedingungen zustimmen.",
+ "t_changes": "Neue Fassungen erscheinen auf dieser Seite mit dem Datum ihres Inkrafttretens. Änderungen gelten nicht rückwirkend. Wenn du nicht einverstanden bist, kannst du die Nutzung beenden.",
+ "t_liability": "Wir arbeiten daran, dass das Spiel stabil läuft. Trotzdem kann es unterbrochen werden oder Fehler enthalten, und Daten können verloren gehen, wenn dein Telefon ausfällt oder du das Spiel deinstallierst. Soweit das Gesetz es erlaubt, haften wir nicht für solche Verluste. Nichts hier beschränkt eine Haftung von uns oder ein Recht von dir, das gesetzlich nicht beschränkt werden darf.",
+ "sum_te": "{n} hat keine Konten, und der Entwickler betreibt keinen Server, der deine Daten speichert. Dein Fortschritt bleibt nur auf deinem Telefon. Das Spiel zeigt Werbung von Google AdMob.",
+ "free_te": "Das Spiel ist kostenlos und zeigt Werbung von Google AdMob. Werbung mit Belohnung ist freiwillig; du kannst jedes Level spielen, ohne sie anzusehen.",
+ "menu_ads": "Datenschutzoptionen",
+ "keep_device": "Daten auf deinem Telefon bleiben, bis du die App-Daten löschst oder die App deinstallierst.",
+ "t_end": "Du kannst die Nutzung jederzeit beenden, indem du die App deinstallierst.",
+ "age": "{n} ist für Personen ab 13 Jahren und richtet sich nicht an Kinder unter 13. Wenn das Recht an deinem Wohnort ein höheres Alter für die Einwilligung in die Datenverarbeitung vorsieht, muss ein Elternteil oder Vormund zustimmen. Wenn du glaubst, dass ein Kind unter 13 uns Daten gesendet hat, schreibe an {m}.",
+ "consent": "Wo das Gesetz es verlangt (etwa im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz), zeigt die App ein Einwilligungsformular, bevor sie Werbung anfordert. Wenn „{a}“ unter Einstellungen erscheint, kannst du deine Wahl dort ändern. Du kannst deine Werbe-ID auch in den Android-Einstellungen zurücksetzen oder löschen."
+}

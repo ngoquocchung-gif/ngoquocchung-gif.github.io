@@ -1,0 +1,17 @@
+{
+ "stored": "Ukończone poziomy, gwiazdki, rekordy, złoto, ulepszenia, przedmioty, nagrody dzienne, statystyki na urządzeniu i ustawienia.",
+ "nobackup": "Gra nie tworzy kopii zapasowej w chmurze. Odinstalowanie gry lub wyczyszczenie jej danych usuwa postępy.",
+ "perm_net": "<b>Internet i stan sieci:</b> tylko do reklam. Możesz grać bez połączenia.",
+ "gold_h": "Złoto i nagrody",
+ "gold": "Złoto i przedmioty istnieją tylko w grze. Nie można ich kupić za pieniądze, wymienić na pieniądze ani przekazać, a po wyczyszczeniu danych gry lub jej odinstalowaniu przepadają. Reklama z nagrodą daje ją dopiero po obejrzeniu wystarczająco długiego fragmentu. Ilości mogą się zmienić w nowej wersji.",
+ "t_age": "Aby korzystać z gry, musisz mieć co najmniej 13 lat. Jeśli w miejscu zamieszkania nie jesteś jeszcze osobą pełnoletnią, na te warunki musi zgodzić się rodzic lub opiekun.",
+ "t_changes": "Nowe wersje pojawiają się na tej stronie wraz z datą wejścia w życie. Zmiany nie działają wstecz. Jeśli się nie zgadzasz, możesz przestać korzystać z gry.",
+ "t_liability": "Dbamy o stabilność gry, ale może ona działać z przerwami lub zawierać błędy, a dane mogą przepaść, gdy telefon ulegnie awarii lub odinstalujesz grę. W zakresie dozwolonym przez prawo nie odpowiadamy za takie straty. Nic w tym dokumencie nie ogranicza naszej odpowiedzialności ani Twoich praw, jeśli prawo na to nie pozwala.",
+ "sum_te": "{n} nie ma kont, a deweloper nie ma serwera przechowującego Twoje dane. Postępy pozostają tylko w Twoim telefonie. Gra wyświetla reklamy Google AdMob.",
+ "free_te": "Gra jest bezpłatna i wyświetla reklamy Google AdMob. Reklamy z nagrodą są opcjonalne; każdy poziom można przejść bez ich oglądania.",
+ "menu_ads": "Opcje prywatności",
+ "consent": "Tam, gdzie wymaga tego prawo (np. w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii), gra pokazuje formularz zgody, zanim zażąda jakiejkolwiek reklamy. Gdy w Ustawieniach pojawi się „{a}”, możesz tam zmienić wybór. Możesz też zresetować lub usunąć identyfikator reklamowy w ustawieniach Androida.",
+ "keep_device": "Dane w telefonie są przechowywane, dopóki nie wyczyścisz danych aplikacji lub jej nie odinstalujesz.",
+ "age": "{n} jest dla osób od 13 lat i nie jest skierowana do dzieci poniżej 13 lat. Jeśli prawo w miejscu zamieszkania wymaga wyższego wieku do wyrażenia zgody na przetwarzanie danych, zgody musi udzielić rodzic lub opiekun. Jeśli uważasz, że dziecko poniżej 13 lat przekazało nam dane, napisz na {m}.",
+ "t_end": "Możesz w każdej chwili przestać korzystać z aplikacji, odinstalowując ją."
+}

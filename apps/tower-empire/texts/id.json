@@ -1,0 +1,17 @@
+{
+ "stored": "Level yang selesai, bintang, rekor, emas, peningkatan, item, hadiah harian, statistik di perangkat, dan pengaturan.",
+ "nobackup": "Game tidak mencadangkan data ke cloud. Mencopot game atau menghapus datanya akan menghilangkan progresmu.",
+ "perm_net": "<b>Internet dan status jaringan:</b> hanya untuk iklan. Kamu bisa bermain tanpa koneksi.",
+ "gold_h": "Emas dan hadiah",
+ "gold": "Emas dan item hanya ada di dalam game. Keduanya tidak bisa dibeli dengan uang, ditukar dengan uang, atau dipindahkan, dan akan hilang jika kamu menghapus data game atau mencopotnya. Iklan berhadiah baru memberi hadiah setelah ditonton cukup lama. Jumlahnya bisa berubah di versi baru.",
+ "t_age": "Kamu harus berusia minimal 13 tahun untuk memakai game ini. Jika belum dewasa menurut hukum di tempatmu, orang tua atau wali harus menyetujui ketentuan ini.",
+ "t_changes": "Versi baru dimuat di halaman ini beserta tanggal berlakunya. Perubahan tidak berlaku surut. Jika tidak setuju, kamu bisa berhenti memakai game ini.",
+ "t_liability": "Kami berusaha agar game stabil, tetapi game bisa terganggu atau mengandung kesalahan, dan data bisa hilang jika ponsel rusak atau game dicopot. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan tersebut. Ketentuan ini tidak membatasi tanggung jawab kami, maupun hakmu, yang menurut hukum tidak boleh dibatasi.",
+ "sum_te": "{n} tidak memiliki akun, dan pengembang tidak memiliki server yang menyimpan datamu. Progresmu hanya ada di ponselmu. Game menampilkan iklan Google AdMob.",
+ "free_te": "Game ini gratis dan menampilkan iklan Google AdMob. Iklan berhadiah bersifat opsional; semua level bisa dimainkan tanpa menontonnya.",
+ "menu_ads": "Opsi privasi",
+ "keep_device": "Data di ponsel disimpan sampai kamu menghapus data aplikasi atau mencopot aplikasi.",
+ "t_end": "Kamu bisa berhenti memakai aplikasi kapan saja dengan mencopotnya.",
+ "age": "{n} untuk orang berusia 13 tahun ke atas dan tidak ditujukan bagi anak di bawah 13 tahun. Jika hukum di tempatmu menetapkan usia lebih tinggi untuk menyetujui pemrosesan data, orang tua atau wali harus menyetujuinya. Jika kamu menduga anak di bawah 13 tahun telah mengirim data kepada kami, tulis ke {m}.",
+ "consent": "Di tempat yang diwajibkan hukum (seperti Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss), aplikasi menampilkan formulir persetujuan sebelum meminta iklan apa pun. Saat \"{a}\" muncul di Pengaturan, kamu bisa mengubah pilihan di sana. Kamu juga bisa menyetel ulang atau menghapus ID iklan di pengaturan Android."
+}

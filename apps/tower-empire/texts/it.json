@@ -1,0 +1,17 @@
+{
+ "stored": "Livelli completati, stelle, record, oro, potenziamenti, oggetti, premi giornalieri, statistiche sul dispositivo e impostazioni.",
+ "nobackup": "Il gioco non salva copie dei dati nel cloud. Se lo disinstalli o ne cancelli i dati, perdi i progressi.",
+ "perm_net": "<b>Internet e stato della rete:</b> solo per gli annunci. Puoi giocare senza connessione.",
+ "gold_h": "Oro e ricompense",
+ "gold": "L’oro e gli oggetti esistono solo nel gioco. Non si comprano con denaro, non si scambiano con denaro e non si trasferiscono, e vanno persi se cancelli i dati del gioco o lo disinstalli. Un annuncio con premio dà la ricompensa solo dopo una visione sufficiente. Le quantità possono cambiare in una nuova versione.",
+ "t_age": "Devi avere almeno 13 anni per usare il gioco. Se non sei ancora maggiorenne dove vivi, un genitore o tutore deve accettare questi termini.",
+ "t_changes": "Le nuove versioni sono pubblicate in questa pagina con la data di decorrenza. Le modifiche non valgono per il passato. Se non sei d’accordo, puoi smettere di usare il gioco.",
+ "t_liability": "Lavoriamo perché il gioco sia stabile, ma può interrompersi o contenere errori, e i dati possono andare persi se il telefono si guasta o se disinstalli il gioco. Nei limiti consentiti dalla legge, non siamo responsabili di queste perdite. Nulla qui limita una nostra responsabilità o un tuo diritto che la legge non consente di limitare.",
+ "sum_te": "{n} non ha account e lo sviluppatore non ha alcun server che conservi i tuoi dati. I progressi restano solo sul tuo telefono. Il gioco mostra annunci di Google AdMob.",
+ "free_te": "Il gioco è gratuito e mostra annunci di Google AdMob. Gli annunci con premio sono facoltativi; puoi giocare tutti i livelli senza guardarli.",
+ "menu_ads": "Opzioni sulla privacy",
+ "keep_device": "I dati sul telefono restano finché non cancelli i dati dell’app o la disinstalli.",
+ "t_end": "Puoi smettere di usare l’app in qualsiasi momento disinstallandola.",
+ "age": "{n} è per persone dai 13 anni in su e non è rivolta ai minori di 13 anni. Se la legge del luogo in cui vivi prevede un’età maggiore per acconsentire al trattamento dei dati, deve acconsentire un genitore o tutore. Se ritieni che un minore di 13 anni ci abbia inviato dati, scrivi a {m}.",
+ "consent": "Dove la legge lo richiede (ad esempio nello Spazio economico europeo, nel Regno Unito e in Svizzera), l’app mostra un modulo di consenso prima di richiedere qualsiasi annuncio. Quando \"{a}\" compare in Impostazioni, puoi cambiare lì la tua scelta. Puoi anche reimpostare o eliminare l’ID pubblicità nelle impostazioni di Android."
+}

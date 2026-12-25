@@ -1,0 +1,17 @@
+{
+ "stored": "Fases concluídas, estrelas, recordes, ouro, melhorias, itens, recompensas diárias, estatísticas no aparelho e configurações.",
+ "nobackup": "O jogo não faz backup dos dados na nuvem. Se você desinstalar o jogo ou limpar os dados, perde o progresso.",
+ "perm_net": "<b>Internet e estado da rede:</b> somente para os anúncios. Você pode jogar sem conexão.",
+ "gold_h": "Ouro e recompensas",
+ "gold": "O ouro e os itens existem apenas no jogo. Não podem ser comprados com dinheiro, trocados por dinheiro nem transferidos, e são perdidos se você limpar os dados do jogo ou desinstalá-lo. Um anúncio premiado só dá a recompensa depois de assistido pelo tempo necessário. As quantidades podem mudar em uma nova versão.",
+ "t_age": "Você precisa ter pelo menos 13 anos para usar o jogo. Se ainda não é maior de idade onde mora, seu pai, mãe ou responsável deve concordar com estes termos.",
+ "t_changes": "Novas versões são publicadas nesta página com a data de vigência. As mudanças não valem para o passado. Se não concordar, você pode parar de usar o jogo.",
+ "t_liability": "Trabalhamos para manter o jogo estável, mas ele pode ser interrompido ou conter erros, e os dados podem ser perdidos se o celular falhar ou se você desinstalar o jogo. Na medida permitida pela lei, não somos responsáveis por essas perdas. Nada aqui limita responsabilidades nossas ou direitos seus que a lei não permita limitar.",
+ "sum_te": "{n} não tem contas, e o desenvolvedor não tem servidor que armazene seus dados. Seu progresso fica apenas no seu celular. O jogo exibe anúncios do Google AdMob.",
+ "free_te": "O jogo é gratuito e exibe anúncios do Google AdMob. Os anúncios premiados são opcionais; você pode jogar todas as fases sem assistir a eles.",
+ "menu_ads": "Opções de privacidade",
+ "keep_device": "Os dados no celular são mantidos até você limpar os dados do app ou desinstalá-lo.",
+ "t_end": "Você pode parar de usar o app a qualquer momento, desinstalando-o.",
+ "age": "{n} é para pessoas com 13 anos ou mais e não se destina a menores de 13. Se a lei de onde você mora definir idade maior para consentir com o tratamento de dados, seu pai, mãe ou responsável deve consentir. Se você acredita que uma criança menor de 13 anos nos enviou dados, escreva para {m}.",
+ "consent": "Onde a lei exige (como no Espaço Econômico Europeu, no Reino Unido e na Suíça), o app mostra um formulário de consentimento antes de solicitar qualquer anúncio. Quando \"{a}\" aparecer em Configurações, você pode mudar sua escolha ali. Você também pode redefinir ou excluir seu ID de publicidade nas configurações do Android."
+}
