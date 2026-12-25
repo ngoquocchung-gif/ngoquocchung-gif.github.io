@@ -16,6 +16,7 @@ SERVICES = {
     'admob': ('Google AdMob', 'https://policies.google.com/technologies/ads', 'admob_link', 'admob_data', 'admob_use'),
     'analytics': ('Google Firebase Analytics, Crashlytics', 'https://firebase.google.com/support/privacy', 'link_privacy', '@analytics_data', 'analytics_use'),
     'config': ('Google Firebase Remote Config', 'https://firebase.google.com/support/privacy', 'link_privacy', 'config_data', 'config_use'),
+    'crash': ('Google Firebase Crashlytics', 'https://firebase.google.com/support/privacy', 'link_privacy', '@crash_data', '@crash_use'),
     'billing': ('Google Play Billing', 'https://policies.google.com/privacy', 'link_privacy', 'billing_data', 'billing_use'),
 }
 MONTHS = 'January February March April May June July August September October November December'.split()

@@ -23,7 +23,7 @@
   {
    "h": "h_sent",
    "table": [
-    "admob", "config"
+    "admob", "config", "crash"
    ],
    "text": [
     "@consent",
