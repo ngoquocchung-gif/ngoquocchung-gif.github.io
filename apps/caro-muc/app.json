@@ -1,0 +1,141 @@
+{
+ "name": "Caro Mực",
+ "package": "com.kythuatso.caromuc",
+ "category": "games",
+ "color": "#4a2c9b",
+ "ink": "#ffffff",
+ "store": "",
+ "updated": "2026-12-25",
+ "effective": "2026-12-25",
+ "services": {},
+ "privacy": [
+  {
+   "summary": "@sum_caro"
+  },
+  {
+   "h": "h_stored",
+   "list": [
+    "@stored",
+    "noask",
+    "backup"
+   ]
+  },
+  {
+   "h": "h_sent",
+   "table": [
+    "admob"
+   ],
+   "text": [
+    "@consent",
+    "abroad"
+   ]
+  },
+  {
+   "h": "h_perm",
+   "list": [
+    "@perm_net",
+    "perm_adid"
+   ]
+  },
+  {
+   "h": "h_keep",
+   "list": [
+    "@keep_device",
+    "keep_backup",
+    "keep_others",
+    "keep_request"
+   ]
+  },
+  {
+   "h": "h_sec",
+   "text": [
+    "security"
+   ]
+  },
+  {
+   "h": "h_age",
+   "text": [
+    "@age"
+   ]
+  },
+  {
+   "h": "h_rights",
+   "text": [
+    "rights"
+   ]
+  },
+  {
+   "h": "h_changes",
+   "text": [
+    "changes"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "summary": "t_intro",
+   "plain": true
+  },
+  {
+   "h": "t_h_age",
+   "text": [
+    "@t_age"
+   ]
+  },
+  {
+   "h": "t_h_free",
+   "text": [
+    "@free_caro"
+   ]
+  },
+  {
+   "h": "@coin_h",
+   "text": [
+    "@coin"
+   ]
+  },
+  {
+   "h": "t_h_dont",
+   "list": [
+    "t_dont_law",
+    "t_dont_copy"
+   ]
+  },
+  {
+   "h": "t_h_ip",
+   "text": [
+    "t_ip"
+   ]
+  },
+  {
+   "h": "t_h_privacy",
+   "text": [
+    "t_privacy"
+   ]
+  },
+  {
+   "h": "t_h_end",
+   "text": [
+    "@t_end"
+   ]
+  },
+  {
+   "h": "t_h_resp",
+   "text": [
+    "@t_liability"
+   ]
+  },
+  {
+   "h": "t_h_changes",
+   "text": [
+    "@t_changes"
+   ]
+  },
+  {
+   "h": "t_h_law",
+   "text": [
+    "t_law"
+   ]
+  }
+ ]
+}

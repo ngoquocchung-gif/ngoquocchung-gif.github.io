@@ -1,0 +1,16 @@
+{
+ "stored": "Coins, the game in progress, solved puzzles, unlocked boards and pieces, daily gifts, stats and settings.",
+ "consent": "Where the law requires it (such as the European Economic Area, the United Kingdom and Switzerland), the game shows a consent form before it requests any ad. When \"Privacy options\" appears in Settings, you can change your choice there. You can also reset or delete your advertising ID in Android settings.",
+ "perm_net": "<b>Internet and network state:</b> only for ads. You can play without a connection.",
+ "t_age": "You must be at least 13 to use the game. If you are not yet an adult where you live, a parent or guardian must agree to these terms.",
+ "t_changes": "New versions are posted on this page with their effective date. Changes do not apply to the past. If you do not agree, you can stop using the game.",
+ "t_liability": "We work to keep the game stable, but it may be interrupted or contain errors, and data may be lost if your phone fails or you uninstall the game. To the extent the law allows, we are not responsible for such losses. Nothing here limits any responsibility of ours, or any right of yours, that the law does not allow to be limited.",
+ "keep_device": "Data on your phone is kept until you clear the app's data or uninstall the app.",
+ "age": "{n} is for people aged 13 and over and is not directed at children under 13. If the law where you live sets a higher age for agreeing to data processing, a parent or guardian must agree for you. If you believe a child under 13 has sent us data, write to {m}.",
+ "t_end": "You can stop using the app at any time by uninstalling it.",
+ "menu_ads": "Privacy options",
+ "sum_caro": "{n} has no accounts, and the developer has no server that stores your data. Data stays on your phone, and in your own Google backup if you turn backup on. The game shows Google AdMob ads.",
+ "coin_h": "Coins and rewards",
+ "coin": "Coins, boards and pieces exist only in the game. They cannot be bought with money, exchanged for money or transferred, and they are lost if you clear the game's data or uninstall it. A rewarded ad gives its reward only once you have watched enough of it. Amounts may change in a new version.",
+ "free_caro": "The game is free and shows Google AdMob ads. Rewarded ads are optional; you can play every level and puzzle without watching them."
+}
