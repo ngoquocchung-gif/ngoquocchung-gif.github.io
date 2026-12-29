@@ -1,52 +1,50 @@
-Engmio: English AI Tutor
+Engmio: Luyện nói tiếng Anh AI
 
-Học 6.000 từ Mindmap, luyện nghe nói và thực hành cùng gia sư AI.
+Học tiếng Anh giao tiếp: gọi cô giáo AI mỗi ngày, sai đâu cô sửa đó.
 
-Engmio là ứng dụng học tiếng Anh dành cho người Việt, kết hợp lộ trình từ vựng có hệ thống với các công cụ AI để bạn chủ động học và thực hành ngay trên điện thoại.
+Ngại nói tiếng Anh với người thật? Hãy gọi cho cô Lily hoặc thầy Leo. Đây là giáo viên AI nói chuyện với bạn bằng giọng nói, nghe bạn nói, sửa lỗi ngay và giải thích bằng tiếng Việt.
+
+GỌI NÓI CHUYỆN VỚI GIÁO VIÊN AI
+
+• Nói chuyện như một cuộc gọi thật, giáo viên có nét mặt và cử động miệng theo lời nói
+• 116 chủ đề và tình huống: du lịch, công việc, phỏng vấn, đi ăn, kết bạn
+• Chọn trình độ từ A1 đến C2; người mới được giảng nhiều bằng tiếng Việt
+• Bản miễn phí: không giới hạn số cuộc gọi, tối đa 3 phút mỗi cuộc
+• Có phiên dịch giọng nói Anh – Việt
+
+BÀI HÔM NAY
+
+• Mỗi ngày một danh sách ngắn trộn từ vựng, ngữ pháp, nói, nghe và viết
+• Thích phần nào học phần đó, không khóa bài
+• Theo dõi tiến độ, chuỗi ngày học và nhắc học đúng giờ bạn chọn
 
 6.000 TỪ VỰNG THEO MINDMAP
 
-• Hệ thống 6.000 từ thông dụng, từ trình độ A1 đến C1.
-• Sắp xếp theo 5 nhóm lớn, 30 chủ đề và 305 nhánh nhỏ để học từ theo ngữ cảnh và mối liên hệ.
-• Lộ trình 300 ngày, khoảng 20 từ mỗi ngày.
-• Mỗi từ có phiên âm Anh-Anh/Anh-Mỹ, nghĩa tiếng Việt, ví dụ, từ cùng họ và các từ dễ nhầm.
-• Ôn tập ngắt quãng, thẻ từ, trắc nghiệm, hoạt động ghi nhớ và luyện nghe theo 5 cấp độ.
+• 6.000 từ thông dụng từ A1 đến C1, chia thành 30 chủ đề và 305 nhánh nhỏ
+• Phiên âm Anh-Anh và Anh-Mỹ, nghĩa tiếng Việt, ví dụ, từ dễ nhầm
+• Ôn tập ngắt quãng: app nhắc lại khi bạn sắp quên
 
-HỌC VÀ THỰC HÀNH CÙNG GIA SƯ AI
+LUYỆN ĐỦ KỸ NĂNG
 
-• Tạo bài học theo trình độ, mục tiêu và chủ đề bạn quan tâm.
-• Chat với gia sư AI để hỏi, luyện tập và nhận giải thích.
-• Luyện ngữ pháp, viết câu và làm bài kiểm tra; nhận phản hồi từ AI.
-• Luyện nghe với bài học và audio giọng đọc.
-• Luyện nói, ghi âm câu trả lời và nhận góp ý về phát âm, cách diễn đạt.
-• Hội thoại Live bằng giọng nói với giáo viên AI.
-• Phiên dịch giọng nói Anh – Việt trong quá trình giao tiếp.
-
-THEO DÕI VÀ DUY TRÌ THÓI QUEN HỌC
-
-• Theo dõi tiến độ, chuỗi ngày học và báo cáo tuần.
-• Xem lại bài đã học trong kho bài và tìm kiếm nội dung cũ.
-• Thiết lập giờ nhắc học và ôn tập trên điện thoại.
+• 64 chủ điểm ngữ pháp từ A1 đến C2, học từng bước ngắn
+• Luyện nói, nghe, viết và kiểm tra, có nhận xét của AI
+• Tự tạo bài học theo chủ đề bạn muốn
 
 GÓI PRO (THUÊ BAO TỰ GIA HẠN)
 
-• Không quảng cáo.
-• Không giới hạn thời gian mỗi cuộc gọi với giáo viên AI, Hội thoại Live và Phiên dịch Live (bản miễn phí: tối đa 4 phút mỗi cuộc gọi).
-• Mở Luyện thi IELTS & SAT và Tiếng Anh chuyên ngành.
-• Có gói 3 tháng và 12 tháng. Giá hiển thị trước khi bạn mua; hủy bất cứ lúc nào trong Google Play.
+• Không quảng cáo, không giới hạn thời gian mỗi cuộc gọi
+• Mở Luyện thi tốt nghiệp THPT môn Tiếng Anh, IELTS & SAT và Tiếng Anh chuyên ngành
+• Gói 3 tháng và 12 tháng; giá hiển thị trước khi mua, hủy bất cứ lúc nào trong Google Play
 
-DỮ LIỆU VÀ QUYỀN RIÊNG TƯ
+DỮ LIỆU CỦA BẠN
 
-• Không cần tạo tài khoản.
-• Tiến độ học và API key được lưu trên thiết bị. Nếu bạn bật sao lưu của Google, một bản sao được lưu vào tài khoản Google của bạn.
-• Khi dùng tính năng AI, nội dung bạn nói, viết và hồ sơ học (tên gọi, trình độ, mục tiêu) được gửi tới Google Gemini bằng API key cá nhân của bạn.
+• Không cần tạo tài khoản; tiến độ học lưu trên điện thoại
+• Khi dùng tính năng AI, nội dung bạn nói, viết và hồ sơ học (tên gọi, trình độ, mục tiêu) được gửi tới Google Gemini bằng API key của bạn
 
-CẦN BIẾT TRƯỚC KHI SỬ DỤNG
+ℹ️ CẦN BIẾT TRƯỚC KHI DÙNG
 
-• Các tính năng AI cần kết nối Internet và Gemini API key cá nhân. Bạn có thể tạo key tại Google AI Studio; hạn mức sử dụng và điều khoản do Google áp dụng.
-• Hệ thống 6.000 từ vựng có thể sử dụng ngoại tuyến sau khi dữ liệu đã có trên thiết bị.
-• Tạo ảnh minh họa cho bài học là tính năng tùy chọn, cần Cloudflare API token và Account ID riêng.
-• Nội dung do AI tạo có thể chưa hoàn toàn chính xác. Hãy kiểm tra thông tin quan trọng và sử dụng nút báo cáo trong ứng dụng nếu gặp nội dung không phù hợp.
-• Bản miễn phí có quảng cáo; quảng cáo được bố trí để không chen vào giữa bài học, phiên nói Live hoặc phiên dịch.
-
-Engmio dành cho người từ 18 tuổi trở lên muốn xây dựng vốn từ vựng, luyện tập thường xuyên và cải thiện khả năng sử dụng tiếng Anh theo nhịp độ của riêng mình.
+• Tính năng AI cần Internet và Gemini API key cá nhân. Google cấp key tại Google AI Studio, kèm hạn mức mỗi ngày; app hướng dẫn lấy từng bước
+• 6.000 từ vựng học được cả khi không có mạng
+• Nội dung do AI tạo có thể chưa chính xác; hãy báo cáo bằng nút 🚩 trong app
+• Bản miễn phí có quảng cáo, không chen vào giữa bài học hay cuộc gọi
+• App dành cho người từ 18 tuổi

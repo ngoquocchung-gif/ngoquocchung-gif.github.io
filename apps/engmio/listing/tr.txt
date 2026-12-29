@@ -1,43 +1,50 @@
-Engmio: English AI Tutor
+Engmio: AI ile İngilizce Konuş
 
-Yapay zekâ İngilizce öğretmeni: zihin haritalı 6.000 kelime, canlı konuşma.
+İngilizce öğren: yapay zekâ öğretmenini ara, konuş, hataların düzelsin.
 
-Engmio, her şeyi senin dilinde açıklayan yapay zekâ destekli bir İngilizce öğretmenidir. Kelime öğren, konuş, dinle ve her gün telefonundan tekrar yap.
+Başkalarıyla İngilizce konuşmaktan çekiniyor musun? Lily'yi veya Leo'yu ara. Bu yapay zekâ öğretmenleri seninle sesli sohbet eder, seni dinler, hatalarını düzeltir ve kendi dilinde açıklar.
 
-🌍 SENİN DİLİNDE AÇIKLAMA
-• Uygulama telefonunun dilini izler: 17 dil tamamen çevrildi, 40 dil kullanılabilir
-• Tek bir dil seç; tüm uygulama ve yapay zekâ öğretmenin o dili kullansın
-• Dersler, diyaloglar ve alıştırmalar doğal İngilizce olarak kalır
+YAPAY ZEKÂ ÖĞRETMENİNİ ARA
 
-🗺️ ZİHİN HARİTASIYLA 6.000 KELİME
-• A1'den C1'e 6.000 sık kullanılan kelime: 5 grup → 30 konu → 305 dal
-• 300 günlük plan, günde yaklaşık 20 kelime
-• İngiliz ve Amerikan IPA, örnek cümleler, kelime aileleri ve karıştırılan kelimeler
-• Unutmadan hemen önce hatırlatan aralıklı tekrar
-• Aktif hatırlama, haritayı yeniden kurma, kartlar, testler ve 5 seviyeli dinleme
+• Gerçek bir arama gibi: öğretmenin yüz ifadeleri var, dudakları sesiyle birlikte hareket ediyor
+• 116 konu ve durum: seyahat, iş, mülakat, restoran, arkadaş edinme
+• A1'den C2'ye seviyeni seç; yeni başlayanlar kendi dilinde daha çok destek alır
+• Ücretsiz sürüm: sınırsız sayıda arama, her biri en fazla 3 dakika
+• İngilizce ile kendi dilin arasında sesli çevirmen
 
-📚 HER GÜN YENİ BİR DERS
-• Seviyene ve hedefine göre dersler, diyaloglar ve doğal seslendirmeyle
+BUGÜNÜN DERSİ
+
+• Her gün kelime, dil bilgisi, konuşma, dinleme ve yazmayı birleştiren kısa bir liste
+• İstediğin bölümü çalış; zorunlu bir sıra yok
+• İlerleme, çalışma serisi ve seçtiğin saatte hatırlatma
+
+ZİHİN HARİTASIYLA 6.000 KELİME
+
+• A1'den C1'e 6.000 yaygın kelime, 30 konu ve 305 küçük dalda
+• İngiliz ve Amerikan telaffuzu, örnekler ve karıştırılan kelimeler
+• Aralıklı tekrar: kelime tam unutmak üzereyken yeniden gelir
+
+TÜM BECERİLER
+
+• A1'den C2'ye 64 dil bilgisi konusu, kısa adımlarla
+• Konuşma, dinleme, yazma ve testler için yapay zekâ geri bildirimi
 • İstediğin konuda kendi dersini oluştur
 
-🎙️ YAPAY ZEKÂ ÖĞRETMENLE KONUŞ
-• Lily veya Leo ile A1'den C2'ye canlı sesli sohbet
-• Telaffuz ve hatalar için kendi dilinde geri bildirim
-• İngilizce ile senin dilin arasında canlı sesli tercüman
+PRO (OTOMATİK YENİLENEN ABONELİK)
 
-👑 ENGMIO PRO (OTOMATİK YENİLENEN ABONELİK)
-• Reklamsız
-• Yapay zekâ öğretmen, canlı sohbet ve canlı tercümanda arama başına süre sınırı yok (ücretsiz sürüm: arama başına en fazla 4 dakika)
-• IELTS ve SAT hazırlığı ile Kariyer İngilizcesi açılır
-• 3 aylık ve 12 aylık planlar. Fiyat satın almadan önce gösterilir; Google Play'den istediğin zaman iptal edebilirsin.
+• Reklam yok, aramalarda süre sınırı yok
+• IELTS ve SAT hazırlığı ile mesleğine özel İngilizce
+• 3 ve 12 aylık planlar; fiyat satın almadan önce gösterilir, Google Play'de istediğin zaman iptal edebilirsin
 
-🔒 VERİLERİN VE GİZLİLİĞİN
-• Hesap gerekmez; ilerleme cihazda saklanır, yedekleme ve geri yükleme vardır
-• Yapay zekâ özellikleri kendi Google Gemini API anahtarını kullanır
-• Yapay zekâ özelliklerini kullandığında söylediklerin, yazdıkların ve öğrenme profilin (ad, seviye, hedef) kendi anahtarınla Google Gemini'ye gönderilir
+VERİLERİN
+
+• Hesap gerekmez; ilerlemen telefonuna kaydedilir
+• Yapay zekâ özelliklerini kullandığında söylediklerin, yazdıkların ve öğrenme profilin (ad, seviye, hedef) kendi API anahtarınla Google Gemini'ye gönderilir
 
 ℹ️ BİLMEN GEREKENLER
-• Yapay zekâ özellikleri için kişisel bir Gemini API anahtarı gerekir. Google bunu aistudio.google.com adresinde 18 yaş ve üzerine ücretsiz verir, günlük kullanım sınırı vardır. Uygulama adım adım gösterir (yaklaşık 3 dakika).
-• Kelimeler, IPA ve İngilizce örnekler çevrimdışı çalışır. Kendi dilindeki anlamları, bir kelime grubunu ilk açtığında yapay zekâ oluşturur ve telefona kaydeder.
-• Yapay zekâ içeriği hatalı olabilir. Uygunsuz içeriği 🚩 düğmesiyle bildirebilirsin.
-• Ücretsiz sürümde reklam vardır; ancak ders, canlı sohbet veya tercüme sırasında gösterilmez.
+
+• Yapay zekâ özellikleri için internet ve kendi Gemini API anahtarın gerekir. Google, anahtarı günlük sınırlarla Google AI Studio'da verir; uygulama adım adım yol gösterir
+• Kelimeler ve İngilizce örnekler çevrimdışı çalışır. Kendi dilindeki anlamları ilk seferde yapay zekâ oluşturur, sonra telefonuna kaydedilir
+• Yapay zekâ içeriği yanlış olabilir; uygulamadaki 🚩 düğmesiyle bildir
+• Ücretsiz sürümde reklam vardır, ders veya arama ortasında çıkmaz
+• 18 yaş ve üzeri içindir
