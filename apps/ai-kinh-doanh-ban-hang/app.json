@@ -1,0 +1,173 @@
+{
+ "name": "AI Kinh Doanh Bán Hàng",
+ "package": "com.ngoquocchung.aikinhdoanhbanhang",
+ "category": "education",
+ "color": "#0B4635",
+ "ink": "#ffffff",
+ "store": "",
+ "updated": "2026-12-31",
+ "effective": "2026-12-31",
+ "services": {
+  "play": {
+   "name": "Google Play Billing",
+   "link": "https://policies.google.com/privacy"
+  }
+ },
+ "privacy": [
+  {
+   "summary": "@sum"
+  },
+  {
+   "h": "h_stored",
+   "list": [
+    "@stored",
+    "noask",
+    "backup"
+   ]
+  },
+  {
+   "h": "h_sent",
+   "table": [
+    "admob",
+    "play"
+   ],
+   "text": [
+    "consent",
+    "@ai_tools",
+    "abroad"
+   ]
+  },
+  {
+   "h": "h_perm",
+   "list": [
+    "@perm_net",
+    "@perm_notif",
+    "perm_adid"
+   ]
+  },
+  {
+   "h": "h_keep",
+   "list": [
+    "@keep_device",
+    "keep_backup",
+    "keep_others",
+    "keep_request"
+   ]
+  },
+  {
+   "h": "h_sec",
+   "text": [
+    "security"
+   ]
+  },
+  {
+   "h": "h_age",
+   "text": [
+    "age"
+   ]
+  },
+  {
+   "h": "h_rights",
+   "text": [
+    "rights"
+   ]
+  },
+  {
+   "h": "h_changes",
+   "text": [
+    "changes"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "summary": "t_intro",
+   "plain": true
+  },
+  {
+   "h": "t_h_age",
+   "text": [
+    "t_age"
+   ]
+  },
+  {
+   "h": "@learn_h",
+   "list": [
+    "@learn1",
+    "@learn2",
+    "@learn3"
+   ]
+  },
+  {
+   "h": "t_h_free",
+   "text": [
+    "@free"
+   ]
+  },
+  {
+   "h": "@pro_h",
+   "list": [
+    "@pro",
+    "t_renew",
+    "@cancel",
+    "@once",
+    "t_price",
+    "t_pricechange",
+    "t_refund",
+    "t_refund_once",
+    "t_restore"
+   ]
+  },
+  {
+   "h": "@tools_h",
+   "text": [
+    "@tools"
+   ]
+  },
+  {
+   "h": "t_h_dont",
+   "list": [
+    "t_dont_law",
+    "@dont_fake",
+    "@dont_resell"
+   ]
+  },
+  {
+   "h": "t_h_ip",
+   "text": [
+    "@ip"
+   ]
+  },
+  {
+   "h": "t_h_privacy",
+   "text": [
+    "t_privacy"
+   ]
+  },
+  {
+   "h": "t_h_end",
+   "list": [
+    "t_end",
+    "@refund_unused"
+   ]
+  },
+  {
+   "h": "t_h_resp",
+   "text": [
+    "@liability"
+   ]
+  },
+  {
+   "h": "t_h_changes",
+   "text": [
+    "t_changes"
+   ]
+  },
+  {
+   "h": "t_h_law",
+   "text": [
+    "t_law"
+   ]
+  }
+ ]
+}
