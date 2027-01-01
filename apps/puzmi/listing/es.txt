@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Coloca bloques, completa líneas y construye una aldea. Juega sin conexión.
+
+Arrastra bloques al tablero, completa una fila o una columna y mira cómo desaparece. Fácil de aprender, relajante de jugar.
+
+• Clásico: un tablero de 8x8 y tu mejor puntuación por superar.
+• Aventura: 120 niveles con hielo, gemas, cofres, bombas y rayos.
+• Sudoku: un tablero de 9x9 donde también se limpian los cuadros de 3x3.
+• Zen: el tablero se despeja solo cuando te quedas sin espacio, así que nunca pierdes.
+• Reto diario: un desafío nuevo cada día.
+• Aldea: convierte las líneas completadas en madera, piedra y oro, y construye 11 edificios hechos de bloques.
+
+Juego limpio: siempre que es posible, comprobamos que cada nuevo grupo de bloques quepa en el tablero, y los anuncios nunca influyen en los bloques que recibes. Sin energía y sin esperas.
+
+Tres estilos visuales, un símbolo en cada color para personas daltónicas y la opción de tocar para colocar si te cuesta arrastrar. Funciona sin conexión a internet. Contiene anuncios.

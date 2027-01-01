@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Xếp khối, xóa hàng và xây ngôi làng của riêng bạn. Chơi không cần mạng.
+
+Kéo khối lên bàn, xếp đầy một hàng hoặc cột là hàng đó biến mất. Dễ hiểu, chơi thư giãn.
+
+• Classic: bàn 8x8, phá kỷ lục của chính bạn.
+• Phiêu lưu: 120 màn có băng, ngọc, rương, bom và sét.
+• Sudoku: bàn 9x9, xóa được cả ô vuông 3x3.
+• Thư giãn: hết chỗ thì bàn tự dọn bớt, không bao giờ thua.
+• Thử thách: mỗi ngày một bàn mới.
+• Ngôi làng: xóa hàng để có gỗ, đá, vàng và xây 11 công trình bằng khối.
+
+Công bằng: mỗi bộ khối mới đều được kiểm tra để xếp vừa khi có thể, và quảng cáo không ảnh hưởng tới khối bạn nhận. Không có năng lượng, không phải chờ.
+
+Ba giao diện, mỗi màu có biểu tượng riêng cho người mù màu, chạm để đặt nếu khó kéo. Chơi được khi không có mạng. Có quảng cáo.

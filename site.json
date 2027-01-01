@@ -106,6 +106,14 @@
  ],
  "redirects": {
   "privacy-policy-vi.html": "/aupip/privacy/vi/",
-  "privacy-policy-english-ai-tutor.html": "/engmio/privacy/"
+  "privacy-policy-english-ai-tutor.html": "/engmio/privacy/",
+  "rainmio/en/privacy-policy.html": "/rainmio/privacy/en/",
+  "rainmio/vi/privacy-policy.html": "/rainmio/privacy/vi/",
+  "rainmio/es/privacy-policy.html": "/rainmio/privacy/es/",
+  "rainmio/pt/privacy-policy.html": "/rainmio/privacy/pt/",
+  "rainmio/id/privacy-policy.html": "/rainmio/privacy/id/",
+  "rainmio/ja/privacy-policy.html": "/rainmio/privacy/ja/",
+  "rainmio/ko/privacy-policy.html": "/rainmio/privacy/ko/",
+  "rainmio/fr/privacy-policy.html": "/rainmio/privacy/fr/"
  }
 }

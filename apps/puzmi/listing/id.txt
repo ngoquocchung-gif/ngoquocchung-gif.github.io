@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Susun blok, penuhi baris, dan bangun desamu sendiri. Main tanpa internet.
+
+Seret blok ke papan, penuhi satu baris atau kolom, lalu lihat blok itu hilang. Mudah dipelajari, santai dimainkan.
+
+• Klasik: papan 8x8 dan skor terbaikmu untuk dipecahkan.
+• Petualangan: 120 level dengan es, permata, peti, bom, dan petir.
+• Sudoku: papan 9x9, kotak 3x3 juga bisa dihapus.
+• Santai: papan merapikan diri saat kamu kehabisan tempat, jadi kamu tidak pernah kalah.
+• Harian: tantangan baru setiap hari.
+• Desa: ubah baris yang terhapus menjadi kayu, batu, dan emas, lalu bangun 11 bangunan dari blok.
+
+Permainan yang adil: setiap set blok baru diperiksa agar muat selama memungkinkan, dan iklan tidak pernah memengaruhi blok yang kamu dapat. Tanpa energi, tanpa menunggu.
+
+Tiga tema tampilan, simbol di setiap warna untuk pemain buta warna, dan ketuk untuk menaruh blok jika sulit menyeret. Bisa dimainkan tanpa koneksi internet. Berisi iklan.

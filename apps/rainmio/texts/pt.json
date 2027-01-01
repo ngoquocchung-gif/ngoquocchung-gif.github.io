@@ -1,0 +1,17 @@
+{
+ "sum": "{n} não tem contas, e o desenvolvedor não tem servidor que receba seus dados. Os mixes salvos e as configurações ficam no celular e, se você ativar o backup, no seu próprio backup do Google. O app pode exibir anúncios do Google AdMob.",
+ "stored": "Os mixes salvos, os últimos sons tocados, os sons abertos com um vídeo e o horário em que expiram, e o idioma escolhido. O app lê o país definido no celular para abrir de graça os sons desse país; essa informação não é enviada ao desenvolvedor.",
+ "perm_net": "<b>Internet e estado da rede:</b> carregar anúncios e abrir esta política. Os sons ficam no app e tocam sem conexão.",
+ "perm_play": "<b>Reprodução em segundo plano e manter o celular ativo:</b> apenas para que o som que você iniciou continue com a tela apagada.",
+ "free": "O app é gratuito e pode exibir anúncios do Google AdMob. Alguns sons ficam bloqueados; você pode escolher assistir a um anúncio premiado para abri-los por 24 horas. A recompensa só é dada depois que o anúncio for assistido pelo tempo necessário. A parte gratuita pode mudar em uma nova versão.",
+ "use_h": "Uso seguro",
+ "use": "{n} serve para relaxar e não substitui a orientação de um médico. Mantenha o volume moderado, principalmente com fones de ouvido, e não use o app quando precisar ficar acordado, como ao dirigir.",
+ "t_liability": "Trabalhamos para manter o app estável, mas ele pode ser interrompido ou conter erros, e os mixes salvos podem ser perdidos se o celular falhar ou se você excluir o app sem backup. Na medida permitida pela lei, não somos responsáveis por essas perdas. Nada aqui limita responsabilidades nossas ou direitos seus que a lei não permita limitar.",
+ "consent": "Onde a lei exige (como no Espaço Econômico Europeu, no Reino Unido e na Suíça), o app mostra um formulário de consentimento antes de solicitar qualquer anúncio. Quando \"Opções de privacidade de anúncios\" aparecer em Configurações, você pode mudar sua escolha ali. Você também pode redefinir ou excluir seu ID de publicidade nas configurações do Android.",
+ "menu_ads": "Opções de privacidade de anúncios",
+ "keep_device": "Os dados no celular são mantidos até você limpar os dados do app ou desinstalá-lo.",
+ "age": "{n} é para pessoas com 13 anos ou mais e não se destina a menores de 13. Se a lei de onde você mora definir idade maior para consentir com o tratamento de dados, seu pai, mãe ou responsável deve consentir. Se você acredita que uma criança menor de 13 anos nos enviou dados, escreva para {m}.",
+ "t_age": "Você precisa ter pelo menos 13 anos para usar o app. Se ainda não é maior de idade onde mora, seu pai, mãe ou responsável deve concordar com estes termos e com qualquer compra.",
+ "t_end": "Você pode parar de usar o app a qualquer momento, desinstalando-o.",
+ "t_changes": "Novas versões são publicadas nesta página com a data de vigência. As mudanças não valem para o passado e não reduzem nada que você já pagou. Se não concordar, você pode parar de usar o app."
+}

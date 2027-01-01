@@ -1,0 +1,17 @@
+{
+ "sum": "{n} tidak memakai akun, dan pengembang tidak punya server yang menerima datamu. Campuran tersimpan dan pengaturan ada di ponsel, dan di cadangan Google milikmu sendiri jika pencadangan aktif. Aplikasi bisa menampilkan iklan Google AdMob.",
+ "stored": "Campuran yang disimpan, suara yang terakhir diputar, suara yang dibuka lewat video beserta waktu berakhirnya, dan bahasa pilihanmu. Aplikasi membaca negara yang diatur di ponsel untuk membuka suara negara itu secara gratis; informasi ini tidak dikirim ke pengembang.",
+ "perm_net": "<b>Internet dan status jaringan:</b> memuat iklan dan membuka kebijakan ini. Suara tersimpan di aplikasi dan bisa diputar tanpa koneksi.",
+ "perm_play": "<b>Pemutaran di latar belakang dan menjaga ponsel tetap aktif:</b> hanya agar suara yang kamu putar tetap berjalan saat layar mati.",
+ "free": "Aplikasi ini gratis dan bisa menampilkan iklan Google AdMob. Sebagian suara terkunci; kamu bisa memilih menonton iklan berhadiah untuk membukanya selama 24 jam. Hadiah hanya diberikan setelah iklan ditonton cukup lama. Bagian gratis bisa berubah di versi baru.",
+ "use_h": "Penggunaan yang aman",
+ "use": "{n} dipakai untuk bersantai dan tidak menggantikan saran dokter. Jaga volume tetap sedang, terutama saat memakai earphone, dan jangan pakai aplikasi saat kamu harus tetap terjaga, misalnya saat mengemudi.",
+ "t_liability": "Kami berusaha agar aplikasi stabil, tetapi aplikasi bisa terganggu atau mengandung kesalahan, dan campuran tersimpan bisa hilang jika ponsel rusak atau aplikasi dihapus tanpa cadangan. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan tersebut. Ketentuan ini tidak membatasi tanggung jawab kami, maupun hakmu, yang menurut hukum tidak boleh dibatasi.",
+ "consent": "Di tempat yang diwajibkan hukum (seperti Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss), aplikasi menampilkan formulir persetujuan sebelum meminta iklan apa pun. Saat \"Pilihan privasi iklan\" muncul di Pengaturan, kamu bisa mengubah pilihan di sana. Kamu juga bisa menyetel ulang atau menghapus ID iklan di pengaturan Android.",
+ "menu_ads": "Pilihan privasi iklan",
+ "keep_device": "Data di ponsel disimpan sampai kamu menghapus data aplikasi atau mencopot aplikasi.",
+ "age": "{n} untuk orang berusia 13 tahun ke atas dan tidak ditujukan bagi anak di bawah 13 tahun. Jika hukum di tempatmu menetapkan usia lebih tinggi untuk menyetujui pemrosesan data, orang tua atau wali harus menyetujuinya. Jika kamu menduga anak di bawah 13 tahun telah mengirim data kepada kami, tulis ke {m}.",
+ "t_age": "Kamu harus berusia minimal 13 tahun untuk memakai aplikasi. Jika belum dewasa menurut hukum di tempatmu, orang tua atau wali harus menyetujui ketentuan ini dan setiap pembelian.",
+ "t_end": "Kamu bisa berhenti memakai aplikasi kapan saja dengan mencopotnya.",
+ "t_changes": "Versi baru dimuat di halaman ini beserta tanggal berlakunya. Perubahan tidak berlaku surut dan tidak mengurangi apa yang sudah kamu bayar. Jika tidak setuju, kamu bisa berhenti memakai aplikasi."
+}

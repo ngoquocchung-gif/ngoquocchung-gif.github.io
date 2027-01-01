@@ -1,0 +1,17 @@
+{
+ "sum": "{n} n’a pas de comptes et le développeur n’a aucun serveur qui reçoit vos données. Vos mix et vos réglages restent sur votre téléphone et, si vous activez la sauvegarde, dans votre propre sauvegarde Google. L’application peut afficher des publicités Google AdMob.",
+ "stored": "Vos mix enregistrés, les derniers sons écoutés, les sons ouverts grâce à une vidéo et leur heure d’expiration, ainsi que la langue choisie. L’application lit le pays défini sur votre téléphone pour ouvrir gratuitement les sons de ce pays ; cette information n’est pas envoyée au développeur.",
+ "perm_net": "<b>Internet et état du réseau :</b> chargement des publicités et ouverture de cette politique. Les sons sont dans l’application et s’écoutent sans connexion.",
+ "perm_play": "<b>Lecture en arrière-plan et maintien du téléphone actif :</b> uniquement pour que le son lancé continue quand l’écran est éteint.",
+ "free": "L’application est gratuite et peut afficher des publicités Google AdMob. Certains sons sont verrouillés ; vous pouvez choisir de regarder une publicité avec récompense pour les ouvrir pendant 24 heures. La récompense n’est accordée qu’après un visionnage suffisant. La partie gratuite peut changer dans une nouvelle version.",
+ "use_h": "Utilisation en toute sécurité",
+ "use": "{n} sert à se détendre et ne remplace pas l’avis d’un médecin. Gardez un volume modéré, surtout avec des écouteurs, et n’utilisez pas l’application lorsque vous devez rester éveillé, par exemple au volant.",
+ "t_liability": "Nous faisons en sorte que l’application soit stable, mais elle peut être interrompue ou contenir des erreurs, et vos mix peuvent être perdus si votre téléphone tombe en panne ou si vous supprimez l’application sans sauvegarde. Dans les limites permises par la loi, nous ne sommes pas responsables de ces pertes. Rien ici ne limite une responsabilité de notre part, ni un droit de votre part, que la loi interdit de limiter.",
+ "consent": "Lorsque la loi l’exige (par exemple dans l’Espace économique européen, au Royaume-Uni et en Suisse), l’application affiche un formulaire de consentement avant de demander la moindre publicité. Quand « Choix de confidentialité des publicités » apparaît dans Paramètres, vous pouvez y modifier votre choix. Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android.",
+ "menu_ads": "Choix de confidentialité des publicités",
+ "keep_device": "Les données du téléphone sont conservées jusqu’à ce que vous effaciez les données de l’application ou la désinstalliez.",
+ "age": "{n} s’adresse aux personnes de 13 ans et plus et ne vise pas les enfants de moins de 13 ans. Si la loi de votre pays fixe un âge plus élevé pour consentir au traitement des données, un parent ou tuteur doit donner son accord. Si vous pensez qu’un enfant de moins de 13 ans nous a transmis des données, écrivez à {m}.",
+ "t_age": "Vous devez avoir au moins 13 ans pour utiliser l’application. Si vous n’êtes pas encore majeur là où vous vivez, un parent ou tuteur doit accepter ces conditions ainsi que tout achat.",
+ "t_end": "Vous pouvez cesser d’utiliser l’application à tout moment en la désinstallant.",
+ "t_changes": "Les nouvelles versions sont publiées sur cette page avec leur date d’effet. Les changements ne s’appliquent pas au passé et ne réduisent rien de ce que vous avez payé. En cas de désaccord, vous pouvez cesser d’utiliser l’application."
+}

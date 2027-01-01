@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Place des blocs, remplis des lignes et bâtis ton village. Jouable hors ligne.
+
+Fais glisser les blocs sur la grille, remplis une ligne ou une colonne et regarde-la disparaître. Facile à apprendre, relaxant à jouer.
+
+• Classique : une grille de 8x8 et ton meilleur score à battre.
+• Aventure : 120 niveaux avec de la glace, des gemmes, des coffres, des bombes et des éclairs.
+• Sudoku : une grille de 9x9 où les carrés de 3x3 s'effacent aussi.
+• Zen : la grille se dégage toute seule quand tu es bloqué, tu ne perds donc jamais.
+• Défi du jour : un nouveau défi chaque jour.
+• Village : transforme les lignes effacées en bois, en pierre et en or, et construis 11 bâtiments en blocs.
+
+Un jeu équitable : dès que c'est possible, chaque nouvelle série de blocs est vérifiée pour tenir sur la grille, et les publicités n'influencent jamais les blocs que tu reçois. Pas d'énergie, pas d'attente.
+
+Trois thèmes visuels, un symbole sur chaque couleur pour les personnes daltoniennes et la possibilité de toucher pour placer si glisser est difficile. Fonctionne sans connexion Internet. Contient des publicités.

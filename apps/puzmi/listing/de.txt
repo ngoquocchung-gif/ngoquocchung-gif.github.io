@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Setze Blöcke, fülle Reihen und baue dein eigenes Dorf. Auch offline spielbar.
+
+Zieh Blöcke aufs Spielfeld, fülle eine Reihe oder Spalte und sieh zu, wie sie verschwindet. Leicht zu lernen, entspannt zu spielen.
+
+• Klassisch: ein 8x8-Feld und deine Bestpunktzahl, die es zu schlagen gilt.
+• Abenteuer: 120 Level mit Eis, Edelsteinen, Truhen, Bomben und Blitzen.
+• Sudoku: ein 9x9-Feld, auf dem auch 3x3-Quadrate verschwinden.
+• Zen: Das Feld räumt sich selbst auf, wenn kein Platz mehr ist. Du verlierst also nie.
+• Tagesrätsel: jeden Tag eine neue Herausforderung.
+• Dorf: Verwandle geräumte Reihen in Holz, Stein und Gold und baue 11 Gebäude aus Blöcken.
+
+Faires Spiel: Wann immer möglich, wird geprüft, dass jeder neue Satz Blöcke aufs Feld passt, und Werbung beeinflusst nie, welche Blöcke du bekommst. Keine Energie, kein Warten.
+
+Drei Designs, ein Symbol auf jeder Farbe für Menschen mit Farbenblindheit und Tippen statt Ziehen, falls das Ziehen schwerfällt. Funktioniert ohne Internetverbindung. Enthält Werbung.

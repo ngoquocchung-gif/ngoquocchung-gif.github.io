@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Place blocks, clear lines and build your own village. Play offline.
+
+Drag blocks onto the board, fill a row or a column and watch it disappear. Easy to learn, relaxing to play.
+
+• Classic: an 8x8 board and your own best score to beat.
+• Adventure: 120 levels with ice, gems, chests, bombs and lightning.
+• Sudoku: a 9x9 board where 3x3 squares clear too.
+• Zen: the board tidies itself when you run out of room, so you never lose.
+• Challenge: a new one every day.
+• Village: turn cleared lines into wood, stone and gold, and build 11 buildings made of blocks.
+
+Fair play: whenever possible, each new set of blocks is checked to make sure it fits, and ads never affect the blocks you get. No energy, no waiting.
+
+Three visual themes, a symbol on every color for color-blind players, and tap to place if dragging is hard. Works without an internet connection. Contains ads.

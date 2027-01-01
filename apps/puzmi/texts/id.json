@@ -1,0 +1,16 @@
+{
+ "sum": "{n} tidak memakai akun, dan pengembang tidak punya server yang menerima data permainanmu. Progresmu tersimpan di ponsel, dan di cadangan Google milikmu sendiri jika pencadangan aktif. Game ini menampilkan iklan Google AdMob.",
+ "stored": "Permainan yang sedang berjalan, skor terbaik, level, desa dan sumber daya, hadiah dan misi, serta pengaturan.",
+ "consent": "Di tempat yang diwajibkan hukum (seperti Wilayah Ekonomi Eropa, Inggris Raya, dan Swiss), aplikasi menampilkan formulir persetujuan sebelum meminta iklan apa pun. Saat \"Privasi iklan\" muncul di Pengaturan, kamu bisa mengubah pilihan di sana. Kamu juga bisa menyetel ulang atau menghapus ID iklan di pengaturan Android.",
+ "perm_net": "<b>Internet dan status jaringan:</b> memuat iklan dan formulir privasi iklan. Kamu bisa bermain tanpa koneksi.",
+ "keep_device": "Data di ponsel disimpan sampai kamu menghapus data aplikasi atau mencopot aplikasi.",
+ "age": "{n} untuk orang berusia 16 tahun ke atas dan tidak ditujukan bagi anak di bawah 16 tahun. Jika hukum di tempatmu menetapkan usia lebih tinggi untuk menyetujui pemrosesan data, orang tua atau wali harus menyetujuinya. Jika kamu menduga anak di bawah 16 tahun telah mengirim data kepada kami, tulis ke {m}.",
+ "t_age": "Kamu harus berusia minimal 16 tahun untuk memakai aplikasi. Jika belum dewasa menurut hukum di tempatmu, orang tua atau wali harus menyetujui ketentuan ini dan setiap pembelian.",
+ "free": "Game ini gratis dan menampilkan iklan Google AdMob. Iklan berhadiah bersifat opsional; semua level bisa dimainkan tanpa menontonnya.",
+ "gold_h": "Emas dan hadiah",
+ "gold": "Emas dan item hanya ada di dalam game. Keduanya tidak bisa ditukar dengan uang atau dipindahkan, dan akan hilang jika kamu menghapus data game atau mencopotnya. Iklan berhadiah baru memberi hadiah setelah ditonton cukup lama. Jumlahnya bisa berubah di versi baru.",
+ "t_end": "Kamu bisa berhenti memakai aplikasi kapan saja dengan mencopotnya.",
+ "t_changes": "Versi baru dimuat di halaman ini beserta tanggal berlakunya. Perubahan tidak berlaku surut dan tidak mengurangi apa yang sudah kamu bayar. Jika tidak setuju, kamu bisa berhenti memakai aplikasi.",
+ "t_liability": "Kami berusaha agar game stabil, tetapi game bisa terganggu atau mengandung kesalahan, dan data bisa hilang jika ponsel rusak atau game dicopot. Sejauh diizinkan hukum, kami tidak bertanggung jawab atas kehilangan tersebut. Ketentuan ini tidak membatasi tanggung jawab kami, maupun hakmu, yang menurut hukum tidak boleh dibatasi.",
+ "menu_ads": "Privasi iklan"
+}

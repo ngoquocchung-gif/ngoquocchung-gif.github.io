@@ -1,0 +1,16 @@
+Puzmi: Block Puzzle
+
+Encaixe blocos, complete linhas e construa uma vila. Jogue sem internet.
+
+Arraste blocos para o tabuleiro, complete uma linha ou coluna e veja ela sumir. Fácil de aprender, relaxante de jogar.
+
+• Clássico: um tabuleiro 8x8 e o seu recorde para bater.
+• Aventura: 120 fases com gelo, gemas, baús, bombas e raios.
+• Sudoku: um tabuleiro 9x9 em que os quadrados 3x3 também somem.
+• Zen: o tabuleiro se arruma sozinho quando falta espaço, então você nunca perde.
+• Desafio: um novo a cada dia.
+• Vila: transforme linhas completas em madeira, pedra e ouro e construa 11 edifícios feitos de blocos.
+
+Jogo justo: sempre que possível, conferimos se cada novo conjunto de blocos cabe no tabuleiro, e os anúncios nunca afetam os blocos que você recebe. Sem energia e sem espera.
+
+Três temas visuais, um símbolo em cada cor para pessoas daltônicas e a opção de tocar para posicionar se for difícil arrastar. Funciona sem internet. Contém anúncios.

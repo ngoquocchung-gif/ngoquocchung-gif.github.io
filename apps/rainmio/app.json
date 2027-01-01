@@ -1,0 +1,142 @@
+{
+ "name": "Rainmio",
+ "package": "com.kythuatso.rainmio",
+ "category": "lifestyle",
+ "color": "#232c66",
+ "ink": "#ffffff",
+ "store": "",
+ "updated": "2027-01-01",
+ "effective": "2027-01-01",
+ "services": {},
+ "privacy": [
+  {
+   "summary": "@sum"
+  },
+  {
+   "h": "h_stored",
+   "list": [
+    "@stored",
+    "noask",
+    "backup"
+   ]
+  },
+  {
+   "h": "h_sent",
+   "table": [
+    "admob"
+   ],
+   "text": [
+    "@consent",
+    "abroad"
+   ]
+  },
+  {
+   "h": "h_perm",
+   "list": [
+    "@perm_net",
+    "@perm_play",
+    "perm_adid"
+   ]
+  },
+  {
+   "h": "h_keep",
+   "list": [
+    "@keep_device",
+    "keep_backup",
+    "keep_others",
+    "keep_request"
+   ]
+  },
+  {
+   "h": "h_sec",
+   "text": [
+    "security"
+   ]
+  },
+  {
+   "h": "h_age",
+   "text": [
+    "@age"
+   ]
+  },
+  {
+   "h": "h_rights",
+   "text": [
+    "rights"
+   ]
+  },
+  {
+   "h": "h_changes",
+   "text": [
+    "changes"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "summary": "t_intro",
+   "plain": true
+  },
+  {
+   "h": "t_h_age",
+   "text": [
+    "@t_age"
+   ]
+  },
+  {
+   "h": "t_h_free",
+   "text": [
+    "@free"
+   ]
+  },
+  {
+   "h": "@use_h",
+   "text": [
+    "@use"
+   ]
+  },
+  {
+   "h": "t_h_dont",
+   "list": [
+    "t_dont_law",
+    "t_dont_copy"
+   ]
+  },
+  {
+   "h": "t_h_ip",
+   "text": [
+    "t_ip"
+   ]
+  },
+  {
+   "h": "t_h_privacy",
+   "text": [
+    "t_privacy"
+   ]
+  },
+  {
+   "h": "t_h_end",
+   "text": [
+    "@t_end"
+   ]
+  },
+  {
+   "h": "t_h_resp",
+   "text": [
+    "@t_liability"
+   ]
+  },
+  {
+   "h": "t_h_changes",
+   "text": [
+    "@t_changes"
+   ]
+  },
+  {
+   "h": "t_h_law",
+   "text": [
+    "t_law"
+   ]
+  }
+ ]
+}

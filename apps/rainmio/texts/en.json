@@ -1,0 +1,17 @@
+{
+ "sum": "{n} has no accounts, and the developer has no server that receives your data. Your saved mixes and settings stay on your phone, and in your own Google backup if you turn backup on. The app may show Google AdMob ads.",
+ "stored": "Your saved mixes, the last sounds you played, sounds opened with a video and their expiry time, and the language you chose. The app reads the country set on your phone to open that country's sounds for free; this is not sent to the developer.",
+ "perm_net": "<b>Internet and network state:</b> loading ads and opening this policy. Sounds are stored in the app and play without a connection.",
+ "perm_play": "<b>Background playback and keeping the phone awake:</b> only to keep the sound you started playing while the screen is off.",
+ "free": "The app is free and may show Google AdMob ads. Some sounds are locked; you can choose to watch a rewarded ad to open them for 24 hours. The reward is given only once you have watched enough of the ad. The free part may change in a new version.",
+ "use_h": "Using the app safely",
+ "use": "{n} is for relaxing and does not replace advice from a doctor. Keep the volume moderate, especially with headphones, and don't use the app when you need to stay awake, such as while driving.",
+ "t_liability": "We work to keep the app stable, but it may be interrupted or contain errors, and saved mixes may be lost if your phone fails or you delete the app without a backup. To the extent the law allows, we are not responsible for such losses. Nothing here limits any responsibility of ours, or any right of yours, that the law does not allow to be limited.",
+ "consent": "Where the law requires it (such as the European Economic Area, the United Kingdom and Switzerland), the app shows a consent form before it requests any ad. When \"Ad privacy choices\" appears in Settings, you can change your choice there. You can also reset or delete your advertising ID in Android settings.",
+ "menu_ads": "Ad privacy choices",
+ "keep_device": "Data on your phone is kept until you clear the app's data or uninstall the app.",
+ "age": "{n} is for people aged 13 and over and is not directed at children under 13. If the law where you live sets a higher age for agreeing to data processing, a parent or guardian must agree for you. If you believe a child under 13 has sent us data, write to {m}.",
+ "t_age": "You must be at least 13 to use the app. If you are not yet an adult where you live, a parent or guardian must agree to these terms and to any purchase.",
+ "t_end": "You can stop using the app at any time by uninstalling it.",
+ "t_changes": "New versions are posted on this page with their effective date. Changes do not apply to the past and do not reduce anything you have paid for. If you do not agree, you can stop using the app."
+}
